@@ -1,1 +1,0 @@
-![Galaxy.jpg](https://raw.githubusercontent.com/MCSoup-classic/MCGalaxy/93f5664ab3f459bc53567f3c001af96f793623d3/Galaxy.jpg)
