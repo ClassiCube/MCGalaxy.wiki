@@ -2,6 +2,10 @@
 
 It was made by the contributor PatchTest
 
+Shortcuts
+---------------------
+None
+
 Help Message
 ---------------------
 /8ball (message) <br>
