@@ -1,9 +1,9 @@
 The BlockDB format is relatively simple, it only consists a sequence of 16 byte blocks.<br/>
-The blocks are in the order: _BlockDB header_, then a variable number of _BlockDB entry_.
 
 ##### BlockDB header block
+This is the first block in a file.
 ```
-8  | Format identifier "CBDB_MCGb"
+8  | Format identifier "CBDB_MCG"
 2  | Format version, currently '1'
 2  | Width of the map
 2  | Height of the map (vertical)
@@ -11,6 +11,7 @@ The blocks are in the order: _BlockDB header_, then a variable number of _BlockD
 ```
 
 ##### BlockDB entry block
+The rest of the file is a variable number of these blocks.
 ```
 4  | Player ID
 4  | Packed index (x + width * (z + y * length))
@@ -20,7 +21,8 @@ The blocks are in the order: _BlockDB header_, then a variable number of _BlockD
 2  | Flags
 ```
 
-#### BlockDB entry flags
+##### BlockDB entry flags
+This is a enumeration of bit flags that may or may not be set.
 ```
 Bit 0  | Block was manually placed
 Bit 1  | Block was painted
