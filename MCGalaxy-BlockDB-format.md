@@ -1,4 +1,4 @@
-The BlockDB format is relatively simple, it only consists a sequence of 16 byte blocks.<br/>
+The BlockDB format is very simple, it solely consists of a sequence of 16 byte blocks.<br/>
 
 ##### BlockDB header block
 This is the first block in a file.
