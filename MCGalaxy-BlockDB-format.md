@@ -15,7 +15,7 @@ The rest of the file is a variable number of these blocks.
 ```
 4  | Player ID
 4  | Packed index (x + width * (z + y * length))
-4  | Time delta in seconds from reference point (first second of year 2000)
+4  | Time delta in seconds from reference point (first second of year 2010)
 1  | Old raw block ID
 1  | New raw block ID
 2  | Flags
