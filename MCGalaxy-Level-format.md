@@ -4,7 +4,7 @@ _Note: As the uncompressed data can be very large, it is recommended you decompr
 
 ## Main data
 
-#### Header
+### Header
 ```
 2   | Identifier of decimal 1874 (if not 1874, treat as width)
 2   | Width of the map (do not read if identifier is not 1874)
@@ -19,14 +19,14 @@ _Note: As the uncompressed data can be very large, it is recommended you decompr
 1   | Min build permission, ignored  (do not read if identifier is not 1874)
 ```
 
-#### Blocks
+### Blocks
 ```
 var | raw blocks of the map, 1 byte each (number of blocks is width x height x length)
 ```
 _Note: The block id 163 has a special meaning._ <br/>
 It means that the block is a custom block, and that its actual/real id can be found by looking up the custom blocks sparse array at the given coordinates.
 
-#### Custom blocks
+### Custom blocks
 Custom block ids are represented as a sparse array, consisting of groups of 16x16x16 sections. This is done to minimise memory usage.
 ```
 1   | 0xBD, means data follows (if not 0xBD, or already end of stream, stop reading)
@@ -39,4 +39,16 @@ Custom block ids are represented as a sparse array, consisting of groups of 16x1
     }
 ```
 
-## Extra data
+## Metadata
+There are a variable number of sections which can be read up to the end of stream.
+
+Each section is identified by a unique byte.
+
+### Physics data
+This section contains persistent data for physics (e.g. time until revert, drop chance, etc), that allows for physics to be properly resumed when a level is loaded again.
+```
+1   | 0xFC, means the section is a physics data section
+4   | number of entries
+var | Each entry is two four-byte integers. (first is position index, second is raw data)
+```
+raw data for an entry is laid out according to [this](https://github.com/Hetal728/MCGalaxy/blob/master/MCGalaxy/Blocks/Physics/PhysicsArgs.cs) structure
