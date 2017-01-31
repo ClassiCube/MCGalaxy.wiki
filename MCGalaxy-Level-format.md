@@ -18,7 +18,7 @@ _Note: This format is an extension of the MCZAll/MCSharp/MCLawl/MCForge level fo
 1   | Spawn horizontal orientation (yaw)
 1   | Spawn vertical orientation (pitch)
 1   | Min access permission, ignored (do not read if identifier is not 1874)
-1   | Min build permission, ignored  (do not read if identifier is not 1874)
+1   | Min build permission,  ignored (do not read if identifier is not 1874)
 ```
 
 ### Blocks
