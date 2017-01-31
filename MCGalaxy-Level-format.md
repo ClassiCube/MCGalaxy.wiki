@@ -29,13 +29,14 @@ It means that the block is a custom block, and that its actual/real id can be fo
 #### Custom blocks
 Custom block ids are represented as a sparse array, consisting of groups of 16x16x16 sections. This is done to minimise memory usage.
 ```
-1   | 0xBD, indicates map has custom blocks (if not 0xBD, or already end of stream, do not read further)
+1   | 0xBD, means data follows (if not 0xBD, or already end of stream, do not read further)
     for (y = 0; y < ceil(height / 16); y += 1)
          for (z = 0; z < ceil(length / 16); z += 1)
               for (x = 0; x < ceil(width / 16); x += 1)
     {
 1   | 1 if this section has data, any other value means it is empty and is skipped
 4096| Custom block ids for this section
+    }
 ```
 
 ## Extra data
