@@ -51,4 +51,13 @@ This section contains persistent data for physics (e.g. time until revert, drop 
 4   | number of entries
 var | Each entry is two four-byte integers. (first is position index, second is raw data)
 ```
+
+
+position index may be unpacked as follows:
+```
+x = (index % width);
+y = (index / width) / length;
+z = (index / width) % length;
+```
+
 raw data for an entry is laid out according to [this](https://github.com/Hetal728/MCGalaxy/blob/master/MCGalaxy/Blocks/Physics/PhysicsArgs.cs) structure
