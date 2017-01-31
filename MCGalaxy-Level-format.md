@@ -12,7 +12,7 @@ _Note: As the uncompressed data can be very large, it is recommended you decompr
 2  | Spawn Z coordinate
 2  | Spawn Y coordinate (vertical)
 1  | Spawn horizontal orientation (yaw)
-1  | Spawn vertical orientation (yaw)
+1  | Spawn vertical orientation (pitch)
 1  | Min access permission, ignored (do not read if identifier is not 1874)
-1  | Min build permission, ignored (do not read if identifier is not 1874)
+1  | Min build permission, ignored  (do not read if identifier is not 1874)
 ```
