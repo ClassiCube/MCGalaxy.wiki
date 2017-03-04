@@ -2,7 +2,7 @@ The level format is entirely compressed with GZip, so you must first decompress 
 
 _Note: As the uncompressed data can be very large, it is recommended you decompress via a streaming approach instead of entirely at once._
 
-_Note: This format is an extension of the MCZAll/MCSharp/MCLawl/MCForge level format, and is forwards compatible with reader software for these formats._
+_Note: This format is an extension of the MCSharp/MCZall/MCLawl/MCForge level format, and is forwards compatible with reader software for these formats._
 
 ## Main data
 
