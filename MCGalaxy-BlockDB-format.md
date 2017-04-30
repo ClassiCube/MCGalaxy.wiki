@@ -9,6 +9,7 @@ This is the first block in a file.
 2  | Height of the map (vertical)
 2  | Length of the map
 ```
+_Note: The map dimensions in the BlockDB may not be the same as the map dimensions in the map file. (If the map has been resized to be smaller for example)_
 
 ##### BlockDB entry block
 The rest of the file is a variable number of these blocks.
