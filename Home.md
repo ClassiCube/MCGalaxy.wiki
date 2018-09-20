@@ -14,6 +14,6 @@ Welcome! Here you can find information for end users and internal technical info
 ## Technical information:
 
 ### File formats:
-[[BlockDB format|MCGalaxy-BlockDB-format]]
+[[BlockDB format|BlockDB-format]]
 
-[[Level format|MCGalaxy-Level-format]]
+[[Level format|Level-format]]
