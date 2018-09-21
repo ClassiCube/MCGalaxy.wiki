@@ -1,7 +1,6 @@
-Welcome! Here you can find information for end users and internal technical information for MCGalaxy.
+Welcome! Here you can find all you want to know (and more) about MCGalaxy.
 
-## End-User documentation
-### Basic
+## Basic usage
 [[Chat|Chat]] [TODO: PM, level chat, @@console, ' /' and ' \', /opchat, /adminchat, rank chat]
 
 [[Commands|Commands]] [TODO: Basic commands, /whois, /place, etc]
@@ -12,7 +11,7 @@ Welcome! Here you can find information for end users and internal technical info
 
 [Creating a server (external)](https://www.classicube.net/forum/viewpost/8196-mcgalaxy_server_creation_guide/)
 
-### Advanced
+## Advanced usage
 [[Brushes|Brushes]]
 
 [[Bots/NPCs|Bots]]
@@ -23,9 +22,11 @@ Welcome! Here you can find information for end users and internal technical info
 
 [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
 
-## Technical information:
+## Technical info (for developers):
 
 ### File formats:
 [[BlockDB format|BlockDB-format]]
 
 [[Level format|Level-format]]
+
+_Think some useful information is missing from here? Let me (UnknownShadow200) know in-game or at unknownshadow200@gmail.com_
