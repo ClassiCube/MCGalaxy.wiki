@@ -1,5 +1,7 @@
 Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
+[TODO: Link from main readme to here]
+
 ## Basic usage
 [[Chat|Chat]] [TODO: PM, level chat, @@console, ' /' and ' \', /opchat, /adminchat, rank chat]
 
