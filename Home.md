@@ -2,11 +2,13 @@ Welcome! Here you can find information for end users and internal technical info
 
 ## End-User documentation
 ### Basic
-[[Commands|Commands]]
+[[Chat|Chat]] [TODO: PM, level chat, @@console, ' /' and ' \', /opchat, /adminchat, rank chat]
+
+[[Commands|Commands]] [TODO: Basic commands, /whois, /place, etc]
 
 [[Drawing|Drawing]]
 
-[[Moderation|Moderation]]
+[[Moderation|Moderation]] [TODO: Mod commands like ban, IP ban, clones]
 
 [Creating a server (external)](https://www.classicube.net/forum/viewpost/8196-mcgalaxy_server_creation_guide/)
 
