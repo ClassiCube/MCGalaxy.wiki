@@ -20,7 +20,7 @@ Draw commands also let you type in a block name or ID after. This causes that bl
 For example, you could do ```/z air``` instead, which would produce this:
 [TODO: screenshot 4]
 
-That's all you really need to know for making simple houses. But if you want to learn more, keep reading!
+That's all you really need to know for making simple houses. Keep reading if you want to learn more though!
 
 ---
 
