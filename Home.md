@@ -11,7 +11,7 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 [Creating a server (external)](https://www.classicube.net/forum/viewpost/8196-mcgalaxy_server_creation_guide/)
 
-## Advanced usage
+## Intermediate usage
 [[Brushes|Brushes]]
 
 [[Bots/NPCs|Bots]]
@@ -22,11 +22,18 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
 
+## Advanced usage
+[[Transforms|Transforms]]
+
+[[Block properties|BlockProps]]
+
 ## Technical info (for developers):
 
 ### File formats:
 [[BlockDB format|BlockDB-format]]
 
 [[Level format|Level-format]]
+
+---
 
 _Think some useful information is missing from here, or I've made a mistake somewhere? Let me (UnknownShadow200) know in-game or at unknownshadow200@gmail.com_
