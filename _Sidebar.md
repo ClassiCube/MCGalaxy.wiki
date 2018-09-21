@@ -1,10 +1,10 @@
 * [Home](https://github.com/UnknownShadow200/ClassicalSharp/wiki)
-### Basic usage
+### Basic
 * [[Chat|Chat]]
 * [[Commands|Commands]]
 * [[Drawing|Drawing]]
 * [[Moderation|Moderation]]
-### Intermediate usage
+### Intermediate
 * [[Brushes|Brushes]]
 * [[Bots/NPCs|Bots]]
 * [[Zones|Zones]]
