@@ -134,7 +134,13 @@ Type ```/static``` again to turn this mode off.
 ### Draw
 
 ### Bezier
+Draws a curved 3D line between two points. You can use ```/bezier``` or just ```/curve```.
 
+First two marks are the endpoints, last mark controls the curvature.
+* Syntax: ```/curve <block>```
+
+[[images/bezier1.png]]
+[[images/bezier2.png]]
 ### Center [TODO: Move this elsewhere]
 
 ### Fill
