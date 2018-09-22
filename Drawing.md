@@ -53,14 +53,21 @@ In the images below, red wool means first mark, green wool second mark, blue woo
 ### Cuboid
 Draws a 3D cuboid/box. You can use ```/cuboid``` or just ```/z```.
 #### Normal
-Syntax: ```/z <block>``` or ```/box <block>```
-#### Hollow
-Syntax: ```/z hollow <block>``` or ```/ch <block>```
-#### Wireframe
-Syntax: ```/z wire <block>``` or ```/cw <block>```
-#### Walls
-Syntax: ```/z walls <block>``` or ```/walls <block>```
+* Syntax: ```/z <block>``` or ```/box <block>```
 
+[[images/cuboid1.png]]
+#### Hollow
+* Syntax: ```/z hollow <block>``` or ```/ch <block>```
+
+[[images/cuboid2.png]]
+#### Wireframe
+* Syntax: ```/z wire <block>``` or ```/cw <block>```
+
+[[images/cuboid3.png]]
+#### Walls
+* Syntax: ```/z walls <block>``` or ```/walls <block>```
+
+[[images/cuboid4.png]]
 ### Spheroid
 Draws a 3D ellipsoid or tube. You can use ```/spheroid``` or just ```/e```.
 #### Normal
@@ -82,13 +89,16 @@ Syntax: ```/copyslot``` or ```/cs```
 ### Line
 Draws a 3D line between two points. You can use ```/line``` or just ```/l```.
 #### Normal
-Syntax: ```/l <block>```
+* Syntax: ```/l <block>```
+
 [[images/line1.png]]
 #### Wall
-Syntax: ```/l walls <block>```
+* Syntax: ```/l walls <block>```
+
 [[images/line2.png]]
 #### Straight
-Syntax: ```/l straight <block>```
+* Syntax: ```/l straight <block>```
+
 [[images/line3.png]]
 [TODO: do we mention lines connected here? maybe in repeated? does seem a bit advanced for 'simple' though]
 
@@ -132,7 +142,10 @@ Type ```/static``` again to turn this mode off.
 ### ImagePrint
 
 ### Maze
+Draws a 2D maze 2 blocks high (always doubleslab and leaves).
+* Syntax: ```/maze```
 
+[[images/maze.png]]
 ### Outline
 
 ### Pyramid
@@ -145,6 +158,8 @@ Type ```/static``` again to turn this mode off.
 
 ### Triangle
 Draws a 3D triangle. You can use ```/triangle``` or just ```/tri```.
+* Syntax: ```/tri <block>```
+
 [[images/triangle.png]]
 ### Write
 
