@@ -83,10 +83,13 @@ Syntax: ```/copyslot``` or ```/cs```
 Draws a 3D line between two points. You can use ```/line``` or just ```/l```.
 #### Normal
 Syntax: ```/l <block>```
-#### Hollow
-Syntax: ```/l straight <block>```
+[[images/line1.png]]
 #### Wall
 Syntax: ```/l walls <block>```
+[[images/line2.png]]
+#### Straight
+Syntax: ```/l straight <block>```
+[[images/line3.png]]
 [TODO: do we mention lines connected here? maybe in repeated? does seem a bit advanced for 'simple' though]
 
 ### Replace
@@ -142,7 +145,7 @@ Type ```/static``` again to turn this mode off.
 
 ### Triangle
 Draws a 3D triangle. You can use ```/triangle``` or just ```/tri```.
-
+[[images/triangle.png]]
 ### Write
 
 [TODO: Describe Tree, ReplaceBrush draw commands in brushes]
