@@ -69,14 +69,19 @@ Draws a 3D cuboid/box. You can use ```/cuboid``` or just ```/z```.
 
 [[images/cuboid4.png]]
 ### Spheroid
-Draws a 3D ellipsoid or tube. You can use ```/spheroid``` or just ```/e```.
+Draws a 3D ellipsoid or cylinder. You can use ```/spheroid``` or just ```/e```.
 #### Normal
-Syntax: ```/e <block>```
-#### Hollow
-Syntax: ```/e hollow <block>``` or ```/eh <block>```
-#### Tube
-Syntax: ```/e vertical <block>``` or ```/cylinder <block>```
+* Syntax: ```/e <block>```
 
+[[images/spheroid1.png]]
+#### Hollow
+* Syntax: ```/e hollow <block>``` or ```/eh <block>```
+
+[[images/spheroid2.png]]
+#### Tube
+* Syntax: ```/e vertical <block>``` or ```/cylinder <block>```
+
+[[images/spheroid3.png]]
 ### Copy and paste
 #### Copy
 Syntax: ```/copy``` or ```/c```
