@@ -3,16 +3,20 @@ Drawing commands allow you to quickly change many blocks in one go. It's similar
 ## Basic usage
 
 1. Type ```/z``` into chat
-[TODO: screenshot 1]
+
+[[images/basic1.png]]
 
 2. Delete or place a block
-[TODO: screenshot 2]
+
+[[images/basic2.png]]
 
 3. Delete or place another block
-[TODO: screenshot 3]
 
-With just two clicks, we've made 40 blocks of wood! (Note I'm holding Wood in my inventory)
+[[images/basic3.png]]
 
+And with just two clicks, we've made 288 blocks of stone! (Note I'm holding Stone in my inventory)
+
+[[images/basic4.png]]
 ---
 
 Draw commands also let you type in a block name or ID after. This causes that block to be used for drawing, instead of your held block.
