@@ -31,7 +31,7 @@ Continue reading for more in-depth information and other drawing commands.
 ---
 
 ## Marks
-Marks are the input points/coordinates for a drawing command. (e.g. the 2 opposite corners of a box)
+Marks are the input points/coordinates for a drawing command. (e.g. two opposite corners of a box)
 
 After typing in a drawing command, the location of the next few blocks you place/delete are used as marks.
 
