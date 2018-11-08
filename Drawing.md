@@ -55,7 +55,7 @@ Listed below are the basic drawing commands. Advanced/specialised [TODO: better 
 
 In the images below, red wool means first mark, green wool second mark, blue wool third mark.
 ### Cuboid
-Draws a 3D cuboid/box. You can use ```/cuboid``` or just ```/z```.
+Draws a 3D cuboid/box. Type ```/cuboid``` or just ```/z```.
 #### Normal
 * Syntax: ```/z <block>``` or ```/box <block>```
 
@@ -73,7 +73,7 @@ Draws a 3D cuboid/box. You can use ```/cuboid``` or just ```/z```.
 
 [[images/cuboid4.png]]
 ### Spheroid
-Draws a 3D ellipsoid or cylinder. You can use ```/spheroid``` or just ```/e```.
+Draws a 3D ellipsoid or cylinder. Type ```/spheroid``` or just ```/e```.
 #### Normal
 * Syntax: ```/e <block>```
 
@@ -96,7 +96,7 @@ Syntax: ```/paste``` or ```/v```
 Syntax: ```/copyslot``` or ```/cs```
 
 ### Line
-Draws a 3D line between two points. You can use ```/line``` or just ```/l```.
+Draws a 3D line between two points. Type ```/line``` or just ```/l```.
 #### Normal
 * Syntax: ```/l <block>```
 
@@ -112,7 +112,7 @@ Draws a 3D line between two points. You can use ```/line``` or just ```/l```.
 [TODO: do we mention lines connected here? maybe in repeated? does seem a bit advanced for 'simple' though]
 
 ### Replace
-Changes certain blocks to another block in a cuboid/box. You can use ```/replace``` or just ```/r```.
+Changes certain blocks to another block in a cuboid/box. Type ```/replace``` or just ```/r```.
 
 [TODO: do we need all those 'you can...'?)]
 
