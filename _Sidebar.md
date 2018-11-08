@@ -1,4 +1,4 @@
-* [Home](https://github.com/UnknownShadow200/ClassicalSharp/wiki)
+* [Home](https://github.com/UnknownShadow200/MCGalaxy/wiki)
 ### Basic
 * [[Chat|Chat]]
 * [[Commands|Commands]]
