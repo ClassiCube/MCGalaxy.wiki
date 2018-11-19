@@ -157,7 +157,7 @@ First two marks are the endpoints, last mark controls the curvature.
 ### ImagePrint
 
 ### Maze
-Draws a 2D maze 2 blocks high (always doubleslab and leaves).
+Draws a 2D maze 3 blocks high (always doubleslab and leaves).
 * Syntax: ```/maze```
 
 [[images/maze.png]]
