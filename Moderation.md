@@ -28,7 +28,7 @@ Shows a public message warning the given player. After 3 warnings the player is 
 Teleports you to the next guest player in need of checking. (Note: Only guests that have not been patrolled by any staff member in the last member are checked)
 
 #### /Hide
-Enters hidden mode which makes lower ranked players unable to see you in the level.
+Enters hidden mode which makes lower ranked players unable to see you.
 
 #### /Follow [player]
 Enters follow mode which makes you automatically follow all the movements of the player.
