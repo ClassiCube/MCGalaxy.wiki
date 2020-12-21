@@ -1,4 +1,4 @@
-The unfortunate reality of running a server is that not all players will be upstanding role models. As a staff member or owner of a server, at some point you will have to deal with players who spam, insult others, delete builds, and so on.
+As a staff member or owner of a server, at some point you will have to deal with players who spam, insult others, delete builds, and so on.
 
 A variety of tools are included to deal with such players. Listed below are the most common tools:
 
