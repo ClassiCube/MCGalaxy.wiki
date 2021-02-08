@@ -1,3 +1,4 @@
+Sited from [Dis](https://dl.dropboxusercontent.com/s/xo32vdixxcboouz/Bots.txt)
 ## Bots overview
 
 Bots are basically "fake" player entities that you can add into your maps for flavour/decoration.
