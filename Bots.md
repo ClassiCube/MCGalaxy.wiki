@@ -1,8 +1,8 @@
-----------Bots overview----------
+## Bots overview
 
 Bots are basically "fake" player entities that you can add into your maps for flavour/decoration.
 
-----------Basic Commands----------
+## Basic Commands
 
 /botadd [nametag] -- add a bot at your position with the [nametag] you input.
 	If the nametag is the name of a ClassiCube player, the bot will have their skin (Usernames for this purpose are case sensitive).
@@ -18,8 +18,7 @@ Bots are basically "fake" player entities that you can add into your maps for fl
 	"/botremove all" will remove ALL the bots in your map.
 	"/botremove all [player name]" will remove all the bots created by that player from the map.
 
-----------Advanced Customization----------
-
+## Advanced Customization
 Notice: /botnick is a custom command in Not Awesome 2. If you are on another server, will have to use /nick bot [bot's nametag] [new nickname]
 /botnick [bot's nametag] [new nickname] -- Changes the bot's nametag, but only visually.
 	This means you still need to use its original nametag when targeting it with commands.
@@ -62,7 +61,7 @@ Notice: /botnick is a custom command in Not Awesome 2. If you are on another ser
 	
 /entrot bot [bot's nametag] x/z [angle] -- Sets the X or Z axis rotation (in degrees) of that bot.
 
-----------Information commands----------
+## Information commands
 
 /botinfo -- After using this command, click a bot to display its information.
 /botinfo [bot's nametag] -- Same as above, but instead of clicking a bot, type its name directly.
