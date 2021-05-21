@@ -1,32 +1,52 @@
 # This page is still a draft
 
-MCGalaxy includes built-in support for sending chat from in-game to Discord. (and vice versa) 
+MCGalaxy includes a built-in Discord relay bot which allows you to:
+* Send in-game chat to Discord
+* Send Discord chat to in-game
+* Run in-game commands from Discord
 
-[make sure to specify both CLI and GUI here]
+This guide will explain how to setup and configure the Discord relay bot
 
-### Setting up a bot account
+Note: You should enable **Developer Mode** in *User Settings* -> *App Settings* - you'll need this later
+![image](https://user-images.githubusercontent.com/6509348/119200540-74c58e00-bad0-11eb-9dde-ed1b7c67d7b5.png)
 
-1. Create a bot account
-2. Invite the bot account to guild/server
-3. Get the bot token
+## Setting up a bot account
 
-If you're unsure how to do this, a good tutorial is available here https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token
+1. Create a bot account in [Developer Portal](https://discord.com/developers/applications)
+2. Invite the bot account to the guild/server
+3. Copy the bot account's token
 
-### General channels
+See [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for a more detailed guide
+
+---
+
+**GUI**
+
+Go to *Settings* -> *IRC*, then tick `Enable Discord integration` and paste the bot token into `Bot token`
+
+![image](https://user-images.githubusercontent.com/6509348/119198926-822d4900-bacd-11eb-977b-8ba219de1f64.png)
+
+**CLI**
+
+Open *properties/discordbot.properties* in a text editor, then set `enabled` to *true* and paste the bot token for `token`
+
+![image](https://user-images.githubusercontent.com/6509348/119199551-a2a9d300-bace-11eb-9ac8-6af40cc4253c.png)
+
+## General channels
 
 General text messages [todo explain more]
 
 
-### Operator channels
+## Operator channels
 You can optionally specify channels as opchannels - MCGalaxy will only send staff-only messages (e.g. /opchat) here, and any messages created in these channels will be sent to /opchat in-game.
 [todo explain more]
 
-### Controllers
+## Controllers
 You can optionally allow certain users to execute commands from Discord
 
 1. Copy User ID by right clicking their name (todo screenshot)
 2. /DiscordControllers add [user id]
 3. Then you can type .x [command] [command arguments] or DM bot directly (todo example)
 
-### Advanced stuff 
+## Advanced stuff 
 ??? replacements, banned commands, who knows
