@@ -36,9 +36,17 @@ Open *properties/discordbot.properties* in a text editor, then set `enabled` to 
 
 General text messages [todo explain more]
 
+* Anyone can type `.who` to see a list of online players
+* All general in-game chat will be sent to this channel
+* Any messages sent to this channel will appear in-game
+[todo explain more]
 
 ## Operator channels
-You can optionally specify channels as opchannels - MCGalaxy will only send staff-only messages (e.g. /opchat) here, and any messages created in these channels will be sent to /opchat in-game.
+You can optionally specify channels as opchannels -
+
+* Anyone can type `.who` to see a list of online players
+* All staff-only chat (e.g. /opchat) will be sent to this channel
+* Any messages sent to this channel will be appear in-game as /opchat messages 
 [todo explain more]
 
 ## Controllers
