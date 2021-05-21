@@ -6,15 +6,18 @@ MCGalaxy includes built-in support for sending chat from in-game to Discord. (an
 
 ### Setting up a bot account
 
-create bot account and add it to server https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token
+1. Create a bot account
+2. Invite the bot account to guild/server
+3. Get the bot token
 
-### Basic configuration
+If you're unsure how to do this, a good tutorial is available here https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token
 
-1. Get bot token
-2. Specify channels
+### General channels
+
+General text messages [todo explain more]
 
 
-### Opchannels
+### Operator channels
 You can optionally specify channels as opchannels - MCGalaxy will only send staff-only messages (e.g. /opchat) here, and any messages created in these channels will be sent to /opchat in-game.
 [todo explain more]
 
