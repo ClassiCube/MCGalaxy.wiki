@@ -100,8 +100,11 @@ To add a controller user:
 Controller users can execute in-game commands from Discord by either
 1. Typing `.x [command] [arguments]` on a General or Operator channel
 
+![image](https://user-images.githubusercontent.com/6509348/119210269-a8171580-baee-11eb-9e5b-97a085e18349.png)
+
 2. DMing the bot account `[command] [arguments]`
-3. Then you can type .x [command] [command arguments] or DM bot directly (todo example)
+
+![image](https://user-images.githubusercontent.com/6509348/119210351-0b08ac80-baef-11eb-9a39-003962a5ee9b.png)
 
 ## Advanced stuff 
 To be written at some point.
