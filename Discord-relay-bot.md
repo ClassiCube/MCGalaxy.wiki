@@ -74,9 +74,10 @@ Right click the channel, then click `Copy ID`
 
 Paste the channel ID into `OpChannel ID` (Use a comma to separate channel IDs)
 
-![image](https://user-images.githubusercontent.com/6509348/119209399-bdd60c00-bae9-11eb-8f91-cc0ebc9a2702.png)
+![image](https://user-images.githubusercontent.com/6509348/119210143-1e674800-baee-11eb-95b2-d3159ad33262.png)
 
-![image](https://user-images.githubusercontent.com/6509348/119209586-c4b14e80-baea-11eb-8c29-1096f2813c4f.png)
+![image](https://user-images.githubusercontent.com/6509348/119210152-317a1800-baee-11eb-86bd-d1693345f6e7.png)
+
 
 **CLI**
 
@@ -86,12 +87,21 @@ Open *properties/discordbot.properties* in a text editor, then paste the channel
 
 ![image](https://user-images.githubusercontent.com/6509348/119209810-3211af00-baec-11eb-81c3-b6e88e5d6759.png)
 
-## Controllers
-You can optionally allow certain users to execute commands from Discord
+## Controller users
+You can allow certain users to execute in-game commands from Discord
 
-1. Copy User ID by right clicking their name (todo screenshot)
-2. /DiscordControllers add [user id]
+To add a controller user:
+1. Right click the user on Discord and then click `Copy User ID`
+
+![image](https://user-images.githubusercontent.com/6509348/119210015-6a65bd00-baed-11eb-8c06-a56305e22536.png)
+
+2. In-game type `/DiscordControllers add [user id]`
+
+Controller users can execute in-game commands from Discord by either
+1. Typing `.x [command] [arguments]` on a General or Operator channel
+
+2. DMing the bot account `[command] [arguments]`
 3. Then you can type .x [command] [command arguments] or DM bot directly (todo example)
 
 ## Advanced stuff 
-??? replacements, banned commands, who knows
+To be written at some point.
