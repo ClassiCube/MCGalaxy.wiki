@@ -33,21 +33,58 @@ Open *properties/discordbot.properties* in a text editor, then set `enabled` to 
 ![image](https://user-images.githubusercontent.com/6509348/119199551-a2a9d300-bace-11eb-9ac8-6af40cc4253c.png)
 
 ## General channels
-
-General text messages [todo explain more]
-
+You can specify one or more Discord channels to treat as general channels
 * Anyone can type `.who` to see a list of online players
-* All general in-game chat will be sent to this channel
-* Any messages sent to this channel will appear in-game
-[todo explain more]
+* All general in-game chat will be sent to these channels
+* Any messages sent to these channels will appear in-game
+
+Right click the channel, then click `Copy ID`
+
+![image](https://user-images.githubusercontent.com/6509348/119209541-80be4980-baea-11eb-8307-d33ee9963c87.png)
+
+---
+
+**GUI**
+
+Paste the channel ID into `Channel ID` (Use a comma to separate channel IDs)
+
+![image](https://user-images.githubusercontent.com/6509348/119209399-bdd60c00-bae9-11eb-8f91-cc0ebc9a2702.png)
+
+![image](https://user-images.githubusercontent.com/6509348/119209586-c4b14e80-baea-11eb-8c29-1096f2813c4f.png)
+
+**CLI**
+
+Open *properties/discordbot.properties* in a text editor, then paste the channel ID into `channel-ids`
+
+![image](https://user-images.githubusercontent.com/6509348/119209649-296ca900-baeb-11eb-968c-a81cdce0ce23.png)
+
+![image](https://user-images.githubusercontent.com/6509348/119209677-4608e100-baeb-11eb-972d-21f75cbf2141.png)
 
 ## Operator channels
-You can optionally specify channels as opchannels -
-
+You can specify one or more Discord channels to treat as operator channels
 * Anyone can type `.who` to see a list of online players
-* All staff-only chat (e.g. /opchat) will be sent to this channel
-* Any messages sent to this channel will be appear in-game as /opchat messages 
-[todo explain more]
+* All staff-only chat (e.g. /opchat) will be sent to these channels
+* Any messages sent to these channels will be appear in-game as /opchat messages 
+
+Right click the channel, then click `Copy ID`
+
+---
+
+**GUI**
+
+Paste the channel ID into `OpChannel ID` (Use a comma to separate channel IDs)
+
+![image](https://user-images.githubusercontent.com/6509348/119209399-bdd60c00-bae9-11eb-8f91-cc0ebc9a2702.png)
+
+![image](https://user-images.githubusercontent.com/6509348/119209586-c4b14e80-baea-11eb-8c29-1096f2813c4f.png)
+
+**CLI**
+
+Open *properties/discordbot.properties* in a text editor, then paste the channel ID into `op-channel-ids`
+
+![image](https://user-images.githubusercontent.com/6509348/119209763-e19a5180-baeb-11eb-906e-56cf791e82eb.png)
+
+![image](https://user-images.githubusercontent.com/6509348/119209810-3211af00-baec-11eb-81c3-b6e88e5d6759.png)
 
 ## Controllers
 You can optionally allow certain users to execute commands from Discord
