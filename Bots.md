@@ -50,7 +50,7 @@ Notice: `/botnick` is a custom command in Not Awesome 2. If you are on another s
 `/skin bot [bot's nametag] [skin]` -- Change the skin of the given bot.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[skin] can be:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a ClassiCube player's name (for example: AndrewPH), case-sensitive;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a direct url to a skin (for example: https://dl.dropbox.com/s/9gx4lhpo3z9s6t2/unkHD.png);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a direct url to a skin (for example: https://dl.dropbox.com/s/9gx4lhpo3z9s6t2/unkHD.png);  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a Minecraft.net player's name, if you begin with a + (for example: +Hypixel).  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note: Skins that use a direct url also apply to non human models such as pig or spider.  
   
