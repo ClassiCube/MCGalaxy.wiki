@@ -10,6 +10,9 @@ Forcefully disconnects the player from the server.
 #### /Ban [player] <reason>
 Kicks the player and then blocks them from ever joining again.
 
+#### /BanIP [ip/player] <reason>
+Kicks any player upon trying to join as long as they are connecting from a certain IP. Does not ban accounts individually.
+
 #### /TempBan [player] [duration] <reason>
 The same as /Ban, but automatically unbans the player after the given duration has passed.
 
@@ -39,4 +42,4 @@ Enters follow mode which makes you automatically follow all the movements of the
 When you next place or delete a block, the server will list all the changes made by players to that block.
 
 #### /UndoPlayer [player] [duration]
-Reverts all block changes by the player in the given duration on the current map.
+Reverts all block changes by the player in the given duration on the current map. You can also use `-area` before the player argument if you only want to undo a player's actions inside a certain area.
