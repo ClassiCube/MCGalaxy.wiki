@@ -2,6 +2,18 @@ As a staff member or owner of a server, at some point you will have to deal with
 
 A variety of commands are included to assist you in dealing with such players. Listed below are the most common commands:
 
+Note: The commands listed below are only a summary. Type `/help [command]` to see more details
+
+### Command syntax
+
+[] means a required argument
+<> means an optional argument
+
+So for instance, with `/Kick [player] <reason>`, you can either do
+
+1) `/kick test`
+2) `/kick test annoying`
+
 ### Dealing punishment
 
 #### /Kick [player] <reason>
@@ -30,7 +42,9 @@ Shows a public message warning the given player. After 3 warnings the player is 
 ### Observing players
 
 #### /Patrol
-Teleports you to the next guest player in need of checking. (Note: Only guests that have not been patrolled by any staff member in the last minute are checked)
+Teleports you to the next guest player in need of checking. 
+
+Note: 'In need of checking' means guests that have not been patrolled by any staff member in the last minute.
 
 #### /Hide
 Enters hidden mode which makes lower ranked players unable to see you.
