@@ -60,5 +60,5 @@ When you next place or delete a block, the server will list all the changes made
 #### /UndoPlayer [player] [duration]
 Reverts all block changes by the player in the given duration on the current map. 
 
-### /UndoArea [player] [duration]
+#### /UndoArea [player] [duration]
 The same as `/UndoPlayer`, but only reverts changes made within a certain area.
