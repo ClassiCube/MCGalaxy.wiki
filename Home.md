@@ -9,7 +9,7 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 [[Drawing|Drawing]]
 
-[[Moderation|Moderation]] [TODO: Mod commands like ban, IP ban, clones]
+[[Moderation|Moderation]]
 
 [Creating a server (external)](https://www.classicube.net/forum/viewpost/8196-mcgalaxy_server_creation_guide/)
 
