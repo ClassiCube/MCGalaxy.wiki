@@ -62,3 +62,14 @@ Reverts all block changes by the player in the given duration on the current map
 
 #### /UndoArea [player] [duration]
 The same as `/UndoPlayer`, but only reverts changes made within a certain area.
+
+### Player information
+
+#### /Info [player]
+Outputs details about the player (e.g. blocks deleted, times kicked)
+
+#### /BanInfo [player]
+Outputs details about the player's last ban and unban 
+
+#### /Clones [player/ip]
+Lists all players who last joined from the given IP address
