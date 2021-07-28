@@ -14,6 +14,8 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 [Creating a server (external)](https://www.classicube.net/forum/viewpost/8196-mcgalaxy_server_creation_guide/)
 
 ## Intermediate usage
+[[Discord relay bot|Discord-relay-bot]]
+
 [[Brushes|Brushes]]
 
 [[Bots/NPCs|Bots]]
