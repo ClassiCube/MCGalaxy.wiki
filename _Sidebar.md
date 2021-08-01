@@ -9,3 +9,5 @@
 * [[Bots/NPCs|Bots]]
 * [[Zones|Zones]]
 * [[Physics|Physics]]
+### Scripting
+* [[API breakages|API breakages]]
