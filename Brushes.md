@@ -1,19 +1,22 @@
 Brushes allow you to alter the output of draw operations
 
-* Solid
+Brush arguments
+Discuss the two ways of /brush arguments and /z arguments. Give equivalence example
 
-* Checkered
+## Solid
 
-* Striped
+## Checkered
 
-* Paste
+## Striped
 
-* Replace 
+## Paste
 
-* ReplaceNot
+## Replace 
 
-* Rainbow
+## ReplaceNot
 
-* Grayscale rainbow
+## Rainbow
 
-* Cloudy
+## Grayscale rainbow
+
+## Cloudy
