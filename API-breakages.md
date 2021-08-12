@@ -9,8 +9,8 @@ Listed here are the known API breakages with each MCGalaxy release:
 * `MCGalaxy.Maths.Vec3F32.Normalise` method now returns a zero instead of NaN vector when given a zero vector
 
 ### 1.9.3.3
-* `MCGalaxy.Scripting.ICompiler` removed `LanguageName` property, replaced with `ShortName` and `FullName`
-* `MCGalaxy.FileIO` renamed to `MCGalaxy.AtomicIO`
 * Plugins now load after main level has been loaded
 * `MCGalaxy.Games.RoundsGame` now handles calling `Picker.HandlesMessage`
 * `LevelInfo.GetConfig(map, out lvl)` replaced with `LevelInfo.GetConfig(map)`
+* `MCGalaxy.FileIO` renamed to `MCGalaxy.AtomicIO`
+* `MCGalaxy.Scripting.ICompiler` removed `LanguageName` property, replaced with `ShortName` and `FullName`
