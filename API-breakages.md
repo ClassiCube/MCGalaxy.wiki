@@ -5,7 +5,7 @@ Listed here are the known API breakages with each MCGalaxy release:
 ### 1.9.3.4
 * `MCGalaxy.Eco.Awards` class moved to `MCGalaxy.Modules.Awards.AwardsList` and `MCGalaxy.Modules.Awards.PlayerAwards`
 * `MCGalaxy.Generator.Foliage.TreeOutput` delegate had `block` parameter changed from `byte` to `ushort`
-* `MCGalaxy.Config.JsonSerialisers` class removed
+* `MCGalaxy.Config.JsonSerialisers` class removed (obsolete)
 * `MCGalaxy.Maths.Vec3F32.Normalise` method now returns a zero instead of NaN vector when given a zero vector
 
 ### 1.9.3.3
