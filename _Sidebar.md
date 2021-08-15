@@ -10,4 +10,5 @@
 * [[Zones|Zones]]
 * [[Physics|Physics]]
 ### Scripting
+* [[API changes|API changes]]
 * [[API breakages|API breakages]]
