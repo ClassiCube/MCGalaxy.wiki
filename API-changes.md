@@ -4,7 +4,7 @@ Listed here are the known **non-breaking** API changes and additions with each M
 * `MCGalaxy.Level.Load` now supports non-lvl maps in path
 * `MCGalaxy.Events.OnShuttingDownEvent` is now called before plugin unload
 * `MCGalaxy.Modules.Relay.Discord.DiscordBot` added `Send` method for sending arbitrary [Discord API](https://discord.com/developers/docs/reference#http-api) messages
-* Added `MCGalaxy.PlayerOperations` class for performing high level player operations
+* `MCGalaxy.PlayerOperations` class added for performing high level player operations
 * `MCGalaxy.Scripting.ICompiler` added `Compile` overload that takes array of source files
 
 ### 1.9.3.3
