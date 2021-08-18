@@ -3,7 +3,7 @@ Although I try to minimise API breakages, **complete API stability is not guaran
 Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.4
-* `MCGalaxy.Network.IPUtil.IsLocal` removed
+* `MCGalaxy.Network.IPUtil.IsLocal` method removed
 * `MCGalaxy.Eco.Awards` class moved to `MCGalaxy.Modules.Awards.AwardsList` and `MCGalaxy.Modules.Awards.PlayerAwards`
 * `MCGalaxy.Generator.Foliage.TreeOutput` delegate had `block` parameter changed from `byte` to `ushort`
 * `MCGalaxy.Config.JsonSerialisers` class removed (obsolete)
@@ -11,7 +11,7 @@ Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.3
 * Plugins now load after main level has been loaded
-* `MCGalaxy.Games.RoundsGame` now handles calling `Picker.HandlesMessage`
-* `LevelInfo.GetConfig(map, out lvl)` replaced with `LevelInfo.GetConfig(map)`
-* `MCGalaxy.FileIO` renamed to `MCGalaxy.AtomicIO`
+* `MCGalaxy.Games.RoundsGame` class now handles calling `Picker.HandlesMessage`
+* `LevelInfo.GetConfig(map, out lvl)` method replaced with `LevelInfo.GetConfig(map)`
+* `MCGalaxy.FileIO` class renamed to `MCGalaxy.AtomicIO`
 * `MCGalaxy.Scripting.ICompiler` removed `LanguageName` property, replaced with `ShortName` and `FullName`
