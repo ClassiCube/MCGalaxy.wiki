@@ -3,6 +3,7 @@ Although I try to minimise API breakages, **complete API stability is not guaran
 Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.4
+* `MCGalaxy.Network.IPUtil.IsLocal` removed
 * `MCGalaxy.Eco.Awards` class moved to `MCGalaxy.Modules.Awards.AwardsList` and `MCGalaxy.Modules.Awards.PlayerAwards`
 * `MCGalaxy.Generator.Foliage.TreeOutput` delegate had `block` parameter changed from `byte` to `ushort`
 * `MCGalaxy.Config.JsonSerialisers` class removed (obsolete)
