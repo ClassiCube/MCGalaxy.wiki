@@ -20,7 +20,7 @@ is equivalent to doing<br>
 `/brush checkered`<br>
 `/z white black`<br>
 
-# Brushes
+# List of Brushes
 
 TODO mention player is holding stone block
 
