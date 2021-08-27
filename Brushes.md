@@ -1,4 +1,4 @@
-Brushes allow you to alter the output of [[draw operations|Drawing#drawing-commands]]
+Brushes allow you to alter the output of [[draw operations|Drawing#drawing-commands]].
 
 #### `/Brush [brush name]`
 Sets your brush to the given brush
@@ -7,13 +7,20 @@ Sets your brush to the given brush
 Lists all available brushes
 
 ## Brush arguments
-Some brushes allow providing additional/parameters for configuration. 
-There are two ways to provide arguments:
-Default brush arguments
-When doing draw operation
-Discuss the two ways of /brush arguments and /z arguments. Give equivalence example
+Some brushes allow providing additional/parameters for configuration.
 
-## Solid
+There are two ways to provide brush arguments:
+* When doing draw operation - e.g. `/z white black`
+* As default brush arguments - e.g. `/brush checkered white black`
+
+For example:<br>
+`/brush checkered white black`<br>
+`/z`<br>
+is equivalent to doing<br>
+`/brush checkered`<br>
+`/z white black`<br>
+
+## Solid Brush
 
 Outputs just one block type
 
@@ -23,7 +30,7 @@ Outputs just one block type
 
 #### `/z [block]`
 
-## Checkered
+## Checkered Brush
 
 Outputs an alternating checkerboard pattern
 
@@ -31,40 +38,40 @@ Outputs an alternating checkerboard pattern
 
 #### `/z [block1] [block2]
 
-## Striped
+## Striped Brush
 
 Outputs an alternating striped pattern
 
 ### Usage
 
-## Paste
+## Paste Brush
 
 ### Usage
 
-## Replace 
+## Replace Brush
 
 ### Usage
 
-## ReplaceNot
+## ReplaceNot Brush
 
 ### Usage
 
-## Rainbow
+## Rainbow Brush
 
 Outputs an alternating rainbow pattern
 
 ### Usage
 
-## Grayscale rainbow
+## Grayscale rainbow Brush
 
 Outputs an alternating grayscale rainbow pattern
 
 ### Usage
 
-## Random
+## Random Brush
 
 ### Usage
 
-## Cloudy
+## Cloudy Brush
 
 ### Usage
