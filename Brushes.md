@@ -1,6 +1,6 @@
 Brushes allow you to alter the output of draw operations
 
-#### /Brush [brush name]
+#### `/Brush [brush name]`
 Sets your brush to the given brush
 
 #### /Brushes
@@ -21,7 +21,7 @@ Outputs just one block type
 
 #### `/z`
 
-#### `/z [block]
+#### `/z [block]`
 
 ## Checkered
 
