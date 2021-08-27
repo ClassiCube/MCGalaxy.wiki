@@ -36,7 +36,7 @@ Outputs an alternating checkerboard pattern
 
 ### Usage
 
-#### `/z [block1] [block2]
+#### `/z [block1] [block2]`
 
 ## Striped Brush
 
