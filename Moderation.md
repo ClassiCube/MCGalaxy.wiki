@@ -6,8 +6,8 @@ Note: The commands listed below are only a summary. Type `/help [command]` to se
 
 ### Command syntax
 
-[] means a required argument
-<> means an optional argument
+`[]` means a required argument<br>
+`<>` means an optional argument
 
 So for instance, with `/Kick [player] <reason>`, you can either do
 
