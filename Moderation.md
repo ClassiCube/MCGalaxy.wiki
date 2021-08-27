@@ -4,7 +4,7 @@ A variety of commands are included to assist you in dealing with such players. L
 
 Note: The commands listed below are only a summary. Type `/help [command]` to see more details
 
-### Command syntax
+## Command syntax
 
 `[]` means a required argument<br>
 `<>` means an optional argument
@@ -14,7 +14,7 @@ So for instance, with `/Kick [player] <reason>`, you can either do
 1) `/kick test`
 2) `/kick test annoying`
 
-### Dealing punishment
+## Dealing punishment
 
 #### /Kick [player] <reason>
 Forcefully disconnects the player from the server.
@@ -39,7 +39,7 @@ Prevents the player from moving or changing blocks for the next given duration.
 #### /Warn [player] <reason>
 Shows a public message warning the given player. After 3 warnings the player is automatically kicked.
 
-### Observing players
+## Observing players
 
 #### /Patrol
 Teleports you to the next guest player in need of checking. 
@@ -52,7 +52,7 @@ Enters hidden mode which makes lower ranked players unable to see you.
 #### /Follow [player]
 Enters follow mode which makes you automatically follow all the movements of the player.
 
-### Block modification 
+## Block modification 
 
 #### /About
 When you next place or delete a block, the server will list all the changes made by players to that block.
@@ -63,7 +63,7 @@ Reverts all block changes by the player in the given duration on the current map
 #### /UndoArea [player] [duration]
 The same as `/UndoPlayer`, but only reverts changes made within a certain area.
 
-### Player information
+## Player information
 
 #### /Info [player]
 Outputs details about the player (e.g. blocks deleted, times kicked)
