@@ -20,6 +20,12 @@ is equivalent to doing<br>
 `/brush checkered`<br>
 `/z white black`<br>
 
+# Brushes
+
+TODO mention player is holding stone block
+
+TODO example screenshot before brushes
+
 ## Solid Brush
 
 Outputs just one block type
