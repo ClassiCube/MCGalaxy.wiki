@@ -1,4 +1,4 @@
-Brushes allow you to alter the output of draw operations
+Brushes allow you to alter the output of [[draw operations|Drawing#drawing-commands]]
 
 #### `/Brush [brush name]`
 Sets your brush to the given brush
