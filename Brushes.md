@@ -3,7 +3,7 @@ Brushes allow you to alter the output of [[draw operations|Drawing#drawing-comma
 #### `/Brush [brush name]`
 Sets your brush to the given brush
 
-#### /Brushes
+#### `/Brushes`
 Lists all available brushes
 
 ## Brush arguments
