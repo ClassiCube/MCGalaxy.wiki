@@ -14,6 +14,8 @@ So for instance, with `/Kick [player] <reason>`, you can either do
 1) `/kick test`
 2) `/kick test annoying`
 
+*TODO: Move to Commands page instead and link to that*
+
 ## Dealing punishment
 
 #### `/Kick [player] <reason>`
