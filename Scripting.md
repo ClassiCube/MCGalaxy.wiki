@@ -10,3 +10,5 @@ Custom commands provide a simple way to add new commands (e.g. `/MyCommand`), al
 
 ## Custom plugins
 
+Custom plugins provide a more advanced way to modify the software.
+
