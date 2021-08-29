@@ -8,11 +8,15 @@ Examples
 
 Add notes for Mono
 
+Autoload commands
+
 ## Custom commands
 
 Custom commands provide a simple way to add new commands (e.g. `/MyCommand`), although are limited in scope compared to plugins.
 
 #### `/cmdcreate [name]`
+
+Generates C# source code for an example command and saves it to `extra/commands/source` folder
 
 #### `/compile [name]`
 
@@ -27,6 +31,8 @@ Custom plugins provide a more advanced way to modify the software.
 #### `/plugins`
 
 #### `/pcreate [name]`
+
+Generates C# source code for an example plugin and saves it to `plugins` folder
 
 #### `/pcompile [name]`
 
