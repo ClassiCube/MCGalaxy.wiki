@@ -8,7 +8,25 @@ The two main ways this can be accomplished are through **Custom commands** and *
 
 Custom commands provide a simple way to add new commands (e.g. `/MyCommand`), although are limited in scope compared to plugins.
 
+#### `/cmdcreate [name]`
+
+#### `/compile [name]`
+
+#### `/cmdload [name]`
+
+#### `/cmdunload [name]`
+
 ## Custom plugins
 
 Custom plugins provide a more advanced way to modify the software.
+
+#### `/plugins`
+
+#### `/pcreate [name]`
+
+#### `/pcompile [name]`
+
+#### `/pload [name]`
+
+#### `/punload [name]`
 
