@@ -4,6 +4,10 @@ The two main ways this can be accomplished are through **Custom commands** and *
 
 ## General reference
 
+Examples
+
+Add notes for Mono
+
 ## Custom commands
 
 Custom commands provide a simple way to add new commands (e.g. `/MyCommand`), although are limited in scope compared to plugins.
