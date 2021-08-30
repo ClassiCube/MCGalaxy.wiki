@@ -20,6 +20,8 @@ Generates C# source code for an example command and saves it to `extra/commands/
 
 #### `/compile [name]`
 
+Compiles the given C# source code file in `extra/commands/source` folder into a .dll
+
 #### `/cmdload [name]`
 
 #### `/cmdunload [name]`
@@ -34,7 +36,7 @@ Generates C# source code for an example plugin and saves it to `plugins` folder
 
 #### `/pcompile [name]`
 
-Compiles the given C# source code file in `extra/commands/source` folder into a .dll
+Compiles the given C# source code file in `plgins` folder into a .dll
 
 #### `/pload [name]`
 
