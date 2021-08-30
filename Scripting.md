@@ -34,6 +34,8 @@ Generates C# source code for an example plugin and saves it to `plugins` folder
 
 #### `/pcompile [name]`
 
+Compiles the given C# source code file in `extra/commands/source` folder into a .dll
+
 #### `/pload [name]`
 
 #### `/punload [name]`
