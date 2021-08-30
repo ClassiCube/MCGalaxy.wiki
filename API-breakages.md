@@ -2,6 +2,9 @@ Although I try to minimise API breakages, **complete API stability is not guaran
 
 Listed here are the known API breakages with each MCGalaxy release:
 
+### 1.8.3.5
+* `MCGalaxy.Player.SendPos(ushort,ushort,ushort)` method removed
+
 ### 1.9.3.4
 * `MCGalaxy.Network.IPUtil.IsLocal` method removed
 * `MCGalaxy.Eco.Awards` class moved to `MCGalaxy.Modules.Awards.AwardsList` and `MCGalaxy.Modules.Awards.PlayerAwards`
