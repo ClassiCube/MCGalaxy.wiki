@@ -28,8 +28,6 @@ Generates C# source code for an example command and saves it to `extra/commands/
 
 Custom plugins provide a more advanced way to modify the software.
 
-#### `/plugins`
-
 #### `/pcreate [name]`
 
 Generates C# source code for an example plugin and saves it to `plugins` folder
@@ -40,3 +38,4 @@ Generates C# source code for an example plugin and saves it to `plugins` folder
 
 #### `/punload [name]`
 
+Unloads the given plugin from the server. See `/plugins` for the list of currently loaded plugins
