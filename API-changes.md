@@ -1,6 +1,6 @@
 Listed here are the known **non-breaking** API changes and additions with each MCGalaxy release:
 
-## 1.9.3.5
+### 1.9.3.5
 * `MCGalaxy.Player` added `SendPosition` method
 
 ### 1.9.3.4
