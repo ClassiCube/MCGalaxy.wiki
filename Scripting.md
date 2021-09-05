@@ -22,11 +22,16 @@ Compiles the given C# source code file in `extra/commands/source` folder into a 
 
 #### `/cmdload [name]`
 
+Loads the custom command(s) from a compiled command .dll into the server
+
 #### `/cmdunload [name]`
+
+Unloads the given command from the server.=
 
 ### Autoloading on server startup
 
-Autoload commands
+cmdautoload.txt.
+TODO explain
 
 ## Custom plugins
 
@@ -38,9 +43,11 @@ Generates C# source code for an example plugin and saves it to `plugins` folder
 
 #### `/pcompile [name]`
 
-Compiles the given C# source code file in `plgins` folder into a .dll
+Compiles the given C# source code file in `plugins` folder into a .dll
 
 #### `/pload [name]`
+
+Loads the plugin(s) from a compiled plugin .dll into the server
 
 #### `/punload [name]`
 
@@ -48,4 +55,4 @@ Unloads the given plugin from the server. See `/plugins` for the list of current
 
 ### Autoloading on server startup
 
-Autoload commands
+Plugins are automatically loaded on server startup by default
