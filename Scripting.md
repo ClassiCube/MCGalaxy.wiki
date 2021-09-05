@@ -26,7 +26,7 @@ Loads the custom command(s) from a compiled command .dll into the server
 
 #### `/cmdunload [name]`
 
-Unloads the given command from the server.=
+Unloads the given command from the server.
 
 ### Autoloading on server startup
 
