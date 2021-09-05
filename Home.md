@@ -43,4 +43,4 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 ---
 
-_Think some useful information is missing from here, or I've made a mistake somewhere? Let me (UnknownShadow200) know in-game or at unknownshadow200@gmail.com_
+_Think some useful information is missing from here, or I've made a mistake somewhere? Let me (UnknownShadow200) know in-game or on Discord as UnknownShadow200#2728_
