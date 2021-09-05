@@ -8,8 +8,6 @@ Examples
 
 Add notes for Mono
 
-Autoload commands
-
 ## Custom commands
 
 Custom commands provide a simple way to add new commands (e.g. `/MyCommand`), although are limited in scope compared to plugins.
@@ -25,6 +23,10 @@ Compiles the given C# source code file in `extra/commands/source` folder into a 
 #### `/cmdload [name]`
 
 #### `/cmdunload [name]`
+
+### Autoloading on server startup
+
+Autoload commands
 
 ## Custom plugins
 
@@ -43,3 +45,7 @@ Compiles the given C# source code file in `plgins` folder into a .dll
 #### `/punload [name]`
 
 Unloads the given plugin from the server. See `/plugins` for the list of currently loaded plugins
+
+### Autoloading on server startup
+
+Autoload commands
