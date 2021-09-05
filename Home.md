@@ -27,6 +27,9 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
 
 ## Advanced usage
+
+[[Scripting|Scripting]]
+
 [[Transforms|Transforms]]
 
 [[Block properties|BlockProps]]
