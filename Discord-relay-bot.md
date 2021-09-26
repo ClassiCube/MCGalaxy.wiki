@@ -106,5 +106,8 @@ Controller users can execute in-game commands from Discord by either
 
 ![image](https://user-images.githubusercontent.com/6509348/119210351-0b08ac80-baef-11eb-9a39-003962a5ee9b.png)
 
+## Adjusting messages
+To be written at some point.
+
 ## Advanced stuff 
 To be written at some point.
