@@ -111,3 +111,7 @@ replacements.txt stuff
 
 ## Advanced stuff 
 Extra options available by editing properties/discordbot.properties in a text editor
+
+### Misc options
+
+### Presence options
