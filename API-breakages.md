@@ -2,6 +2,10 @@ Although I try to minimise API breakages, **complete API stability is not guaran
 
 Listed here are the known API breakages with each MCGalaxy release:
 
+### 1.9.3.6
+* `MCGalaxy.Block.ConvertCPE` method removed
+* `MCGalaxy.Server.CalcMppass` method now requires additional `salt` parameter
+
 ### 1.9.3.5
 * `MCGalaxy.Scripting.IScripting.LoadCommands` method redesigned
 * `MCGalaxy.Scripting.ICompiler` class redesigned
