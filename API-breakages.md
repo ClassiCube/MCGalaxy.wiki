@@ -4,7 +4,6 @@ Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.5
 * `MCGalaxy.Network.Heartbeat` class redesigned
-* `MCGalaxy.Scripting.ICompiler.Compile` return type changed
 * `MCGalaxy.Block.ConvertCPE` method removed
 * `MCGalaxy.Server.CalcMppass` method now requires additional `salt` parameter
 * `MCGalaxy.Scripting.IScripting.LoadCommands` method redesigned
