@@ -3,6 +3,7 @@ Although I try to minimise API breakages, **complete API stability is not guaran
 Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.5
+* `MCGalaxy.Block.CpeCount` renamed to `CPE_COUNT` (binary compatibility unaffected)
 * `MCGalaxy.Network.Heartbeat` class redesigned
 * `MCGalaxy.Block.ConvertCPE` method removed
 * `MCGalaxy.Server.CalcMppass` method now requires additional `salt` parameter
