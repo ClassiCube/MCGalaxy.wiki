@@ -3,7 +3,7 @@ Although I try to minimise API breakages, **complete API stability is not guaran
 Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.6
-* MCGalaxy.Player.leftGame` method removed (obsolete)
+* `MCGalaxy.Player.leftGame` method removed (obsolete)
 ### 1.9.3.5
 * `MCGalaxy.Block.CpeCount` renamed to `CPE_COUNT` (binary compatibility unaffected)
 * `MCGalaxy.Network.Heartbeat` class redesigned
