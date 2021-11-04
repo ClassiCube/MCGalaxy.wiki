@@ -3,6 +3,7 @@ Although I try to minimise API breakages, **complete API stability is not guaran
 Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.6
+* `MCGalaxy.Player.Extensions` field is no longer public
 * `MCGalaxy.Player.ValidName` method removed
 * `MCGalaxy.Formatter.CheckFilenameOnly` method renamed to `ValidFilename`
 * `MCGalaxy.Command.all.Add/Remove/FindByName` methods removed (obsolete)
