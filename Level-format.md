@@ -8,8 +8,8 @@ _Note: This format is an extension of the MCSharp/MCZall/MCLawl/MCForge level fo
 
 ### Header
 ```
-2   | Identifier (if not decimal 1874, treat as width instead. Almost always is 1874)
-2   | Width of the map (do not read if identifier is not 1874)
+2   | Identifier (must be 1874)
+2   | Width of the map
 2   | Length of the map
 2   | Height of the map (vertical)
 2   | Spawn X coordinate
