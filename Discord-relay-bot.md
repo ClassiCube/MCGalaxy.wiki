@@ -1,4 +1,4 @@
-# This page is still a draft
+## Introduction
 
 MCGalaxy includes a built-in Discord relay bot which allows you to:
 * Send in-game chat to Discord
@@ -105,6 +105,8 @@ Controller users can execute in-game commands from Discord by either
 2. DMing the bot account `[command] [arguments]`
 
 ![image](https://user-images.githubusercontent.com/6509348/119210351-0b08ac80-baef-11eb-9a39-003962a5ee9b.png)
+
+# This page is still a draft - remaining work
 
 ## Adjusting messages
 replacements.txt stuff
