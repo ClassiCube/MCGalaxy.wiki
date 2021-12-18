@@ -34,6 +34,8 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 [[Block properties|BlockProps]]
 
+[Dual heartbeats (external)](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
+
 ## Technical info (for developers):
 
 ### File formats:
@@ -43,4 +45,4 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 ---
 
-_Think some useful information is missing from here, or I've made a mistake somewhere? Let me (UnknownShadow200) know in-game or on Discord as UnknownShadow200#2728_
+_Think some useful information is missing from here, or I've made a mistake somewhere? Let me (UnknownShadow200) know on Discord as UnknownShadow200#2728_
