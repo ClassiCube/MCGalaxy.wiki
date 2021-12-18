@@ -18,6 +18,8 @@ Note: You should enable **Developer Mode** in *User Settings* -> *App Settings* 
 
 See [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for a more detailed guide
 
+**Note: Do not share the bot token with anyone else**
+
 ---
 
 **GUI**
