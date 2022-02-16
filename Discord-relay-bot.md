@@ -93,7 +93,7 @@ Open *properties/discordbot.properties* in a text editor, then paste the channel
 You can allow certain users to execute in-game commands from Discord
 
 To add a controller user:
-1. Right click the user on Discord and then click `Copy User ID`
+1. Right click the user on Discord and then click `Copy ID`
 
 ![image](https://user-images.githubusercontent.com/6509348/119210015-6a65bd00-baed-11eb-8c06-a56305e22536.png)
 
