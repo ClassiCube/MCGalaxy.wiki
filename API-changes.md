@@ -2,7 +2,7 @@ Listed here are the known **non-breaking** API changes and additions with each M
 
 ### 1.9.3.9
 * `MCGalaxy.SQL.DatabaseExts` methods are all public now
-* `MCGalaxy.Player.ClientHeldBlock` field is now updated even when following/on train
+* `MCGalaxy.Player.ClientHeldBlock` field is now updated when following/on train
 
 ### 1.9.3.5
 * `MCGalaxy.Modules.Relay.RelayBot` added `UserID` property to retrieve ID of relay bot user
