@@ -4,6 +4,7 @@ Listed here are the known API breakages with each MCGalaxy release:
 
 ### 1.9.3.9
 * Removed `p.SendMessage()`, `Player.SendMessage()`, `Player.Message()` methods from `MCGalaxy.Player` class (just use `p.Message()`)
+* `MCGalaxy.Events.ModAction.TargetName` property removed
 
 ### 1.9.3.6
 * `MCGalaxy.Player.Extensions` field is no longer public
