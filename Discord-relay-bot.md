@@ -10,7 +10,9 @@ This guide will explain how to setup and configure the Discord relay bot
 Note: You should enable **Developer Mode** in *User Settings* -> *App Settings* - you'll need this later
 ![image](https://user-images.githubusercontent.com/6509348/119200540-74c58e00-bad0-11eb-9dde-ed1b7c67d7b5.png)
 
-## Setting up a bot account
+## Setup
+
+#### Setting up a bot account
 
 1. Create a bot account in [Developer Portal](https://discord.com/developers/applications)
 2. Invite the bot account to the guild/server
@@ -22,13 +24,13 @@ See [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot
 
 ---
 
-**GUI**
+#### GUI
 
 Go to *Settings* -> *IRC*, then tick `Enable Discord integration` and paste the bot token into `Bot token`
 
 ![image](https://user-images.githubusercontent.com/6509348/119198926-822d4900-bacd-11eb-977b-8ba219de1f64.png)
 
-**CLI**
+#### CLI
 
 Open *properties/discordbot.properties* in a text editor, then set `enabled` to *true* and paste the bot token for `token`
 
@@ -46,7 +48,7 @@ Right click the channel, then click `Copy ID`
 
 ---
 
-**GUI**
+#### GUI
 
 Paste the channel ID into `Channel ID` (Use a comma to separate channel IDs)
 
@@ -54,7 +56,7 @@ Paste the channel ID into `Channel ID` (Use a comma to separate channel IDs)
 
 ![image](https://user-images.githubusercontent.com/6509348/119209586-c4b14e80-baea-11eb-8c29-1096f2813c4f.png)
 
-**CLI**
+#### CLI
 
 Open *properties/discordbot.properties* in a text editor, then paste the channel ID into `channel-ids`
 
@@ -72,7 +74,7 @@ Right click the channel, then click `Copy ID`
 
 ---
 
-**GUI**
+#### GUI
 
 Paste the channel ID into `OpChannel ID` (Use a comma to separate channel IDs)
 
@@ -81,7 +83,7 @@ Paste the channel ID into `OpChannel ID` (Use a comma to separate channel IDs)
 ![image](https://user-images.githubusercontent.com/6509348/119210152-317a1800-baee-11eb-86bd-d1693345f6e7.png)
 
 
-**CLI**
+#### CLI
 
 Open *properties/discordbot.properties* in a text editor, then paste the channel ID into `op-channel-ids`
 
