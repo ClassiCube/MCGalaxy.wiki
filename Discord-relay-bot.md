@@ -10,9 +10,7 @@ This guide will explain how to setup and configure the Discord relay bot
 Note: You should enable **Developer Mode** in *User Settings* -> *App Settings* - you'll need this later
 ![image](https://user-images.githubusercontent.com/6509348/119200540-74c58e00-bad0-11eb-9dde-ed1b7c67d7b5.png)
 
-## Setup
-
-#### Setting up a bot account
+## Setting up a bot account
 
 1. Create a bot account in [Developer Portal](https://discord.com/developers/applications)
 2. Invite the bot account to the guild/server
