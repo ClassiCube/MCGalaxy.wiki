@@ -22,6 +22,10 @@ See [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot
 
 ---
 
+#### Read permissions
+
+---
+
 #### GUI
 
 Go to *Settings* -> *IRC*, then tick `Enable Discord integration` and paste the bot token into `Bot token`
