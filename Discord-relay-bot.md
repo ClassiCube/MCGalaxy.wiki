@@ -24,6 +24,8 @@ See [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot
 
 #### Read permissions
 
+TODO: Explain Message Content Intent in bot account settings
+
 ---
 
 #### GUI
