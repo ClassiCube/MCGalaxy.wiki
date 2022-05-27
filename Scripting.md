@@ -12,7 +12,6 @@ Add notes for Mono
 
 Custom commands provide a simple way to add new commands (e.g. `/MyCommand`), although are limited in scope compared to plugins.
 
-
 #### Compiling
 
 #### `/cmdcreate [name]`
@@ -25,13 +24,13 @@ Compiles the given C# source code file in `extra/commands/source` folder into a 
 
 #### `/cmdcreate [name] vb`
 
-Generates Visual Basic source code for an example command and saves it to `extra/commands/source` folder
+Generates Visual Basic source code instead
 
 #### `/compile [name] vb`
 
-Compiles the given Visual Basic source code file in `extra/commands/source` folder into a .dll
+Compiles Visual Basic source code instead
 
-#### Loading/unloading
+#### Loading/Unloading
 
 #### `/cmdload [name]`
 
@@ -50,6 +49,8 @@ TODO explain
 
 Custom plugins provide a more advanced way to modify the software.
 
+#### Compiling
+
 #### `/pcreate [name]`
 
 Generates C# source code for an example plugin and saves it to `plugins` folder
@@ -57,6 +58,16 @@ Generates C# source code for an example plugin and saves it to `plugins` folder
 #### `/pcompile [name]`
 
 Compiles the given C# source code file in `plugins` folder into a .dll
+
+#### `/pcreate [name] vb`
+
+Generates Visual Basic source code instead
+
+#### `/pcompile [name] vb`
+
+Compiles Visual Basic source code instead
+
+#### Loading/Unloading
 
 #### `/pload [name]`
 
