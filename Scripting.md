@@ -12,6 +12,9 @@ Add notes for Mono
 
 Custom commands provide a simple way to add new commands (e.g. `/MyCommand`), although are limited in scope compared to plugins.
 
+
+#### Compiling
+
 #### `/cmdcreate [name]`
 
 Generates C# source code for an example command and saves it to `extra/commands/source` folder
@@ -19,6 +22,16 @@ Generates C# source code for an example command and saves it to `extra/commands/
 #### `/compile [name]`
 
 Compiles the given C# source code file in `extra/commands/source` folder into a .dll
+
+#### `/cmdcreate [name] vb`
+
+Generates Visual Basic source code for an example command and saves it to `extra/commands/source` folder
+
+#### `/compile [name] vb`
+
+Compiles the given Visual Basic source code file in `extra/commands/source` folder into a .dll
+
+#### Loading/unloading
 
 #### `/cmdload [name]`
 
