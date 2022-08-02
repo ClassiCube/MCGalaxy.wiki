@@ -42,8 +42,14 @@ Unloads the given command from the server.
 
 ### Autoloading on server startup
 
-cmdautoload.txt.
-TODO explain
+#### 1.9.4.2 and later
+
+Custom commands are automatically loaded on server startup
+
+#### 1.9.4.1 and earlier
+
+Command names must be manually added to `text/cmdautoload.txt`.<br>
+Each command name must be on a separate line
 
 ## Custom plugins
 
