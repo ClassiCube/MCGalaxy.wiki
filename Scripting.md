@@ -2,6 +2,14 @@ MCGalaxy comes with extensive support for scripting/modding the software using C
 
 The two main ways this can be accomplished are through **Custom commands** and **Custom plugins**.
 
+### A word of caution
+
+Plugins execute with **full trust**, or in other words, **they run with the same privileges as the server itself.**
+
+Therefore when using plugins developed by others, you should:
+1) Ensure that you trust the author of the plugin
+2) Try to compile plugins from source code yourself (rather than using pre-compiled DLLs from others)
+
 ## General reference
 
 Examples
