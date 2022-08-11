@@ -34,7 +34,7 @@
         <dllmap dll="gdiplus.dll" target="libgdiplus.so.0"/>
         <dllmap dll="gdi32" target="libgdiplus.so.0"/>
         <dllmap dll="gdi32.dll" target="libgdiplus.so.0"/>
-</configuration
+</configuration>
 ```
 
 ## macOS
