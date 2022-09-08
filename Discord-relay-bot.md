@@ -31,7 +31,7 @@ To enable Message Content Intent in bot account settings:
 2. Click on the bot in the My Applications list
 3. Click `SETTINGS -> Bot` in left pane
 4. Ensure that `MESSAGE CONTENT INTENT` is enabled
-![image](https://user-images.githubusercontent.com/6509348/164329858-5308235a-9365-419b-8a71-fcc0b021e7a7.png)
+![image](https://user-images.githubusercontent.com/6509348/189237716-0cbde334-4c61-4d43-ac3c-dda6882669e8.png)
 5. Save Changes
 
 ---
