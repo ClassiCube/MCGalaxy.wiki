@@ -7,7 +7,7 @@ Sets your brush to the given brush
 Lists all available brushes
 
 ## Brush arguments
-Some brushes allow providing additional/parameters for configuration.
+Most brushes allow providing additional/parameters for configuration.
 
 There are two ways to provide brush arguments:
 * When doing draw operation - e.g. `/z white black`
@@ -19,6 +19,16 @@ For example:<br>
 is equivalent to doing<br>
 `/brush checkered`<br>
 `/z white black`<br>
+
+### Skip block
+
+Note that for `[block]` arguments, in addition to specifying either the name or ID of a block, you can also specify `skip`
+
+The `skip` block will leave the existing blocks in the world unaffected by the draw operation (i.e. skip over them)
+
+TODO word better
+
+TODO explain [block]
 
 # List of Brushes
 
@@ -32,13 +42,13 @@ Outputs a single block pattern
 
 ### Usage
 
-#### `/z`
+#### `(no arguments)`
 
 Uses your currently held block for the single block
 
-#### `/z [block]`
+#### `[block]`
 
-Uses the provided block name or ID for the single block
+Uses the provided block for the single block
 
 ### Examples
 
@@ -55,7 +65,20 @@ Outputs an alternating checkerboard pattern
 
 ### Usage
 
-#### `/z [block1] [block2]`
+#### `(no arguments)`
+
+Uses your currently held block and `skip` block for the alternating blocks
+
+#### `[block]`
+
+Uses the provided block and `skip` block for the alternating blocks
+
+#### `[block1] [block2] ...`
+
+Uses the provided blocks for the alternating blocks (can be more than two)
+
+### Examples
+TODO
 
 ## Striped Brush
 
@@ -63,34 +86,105 @@ Outputs an alternating striped pattern
 
 ### Usage
 
+#### `(no arguments)`
+
+Uses your currently held block and `skip` block for the alternating blocks
+
+#### `[block]`
+
+Uses the provided block and `skip` block for the alternating blocks
+
+#### `[block1] [block2]`
+
+Uses the provided blocks for the alternating blocks
+
+### Examples
+TODO
+
 ## Paste Brush
+TODO
 
 ### Usage
+TODO
+
+### Examples
+TODO
 
 ## Replace Brush
+TODO
 
 ### Usage
+TODO
+
+### Examples
+TODO
 
 ## ReplaceNot Brush
+TODO
 
 ### Usage
+TODO
+
+### Examples
+TODO
 
 ## Rainbow Brush
 
-Outputs an alternating rainbow pattern
+Outputs a rainbow pattern
 
 ### Usage
+#### `(no arguments)`
+
+Outputs blocks in a diagonally repeating pattern
+
+#### `random`
+
+Outputs blocks in a random pattern
+
+### Examples
+TODO
 
 ## Grayscale rainbow Brush
 
-Outputs an alternating grayscale rainbow pattern
+Outputs a grayscale rainbow pattern
 
 ### Usage
+#### `(no arguments)`
+
+Outputs blocks in a diagonally repeating pattern
+
+#### `random`
+
+Outputs blocks in a random pattern
+
+### Examples
+TODO
 
 ## Random Brush
+TODO
+
+### Usage
+TODO
+
+### Examples
+TODO
 
 ### Usage
 
 ## Cloudy Brush
+TODO
 
 ### Usage
+TODO
+
+### Examples
+TODO
+
+## Gradient Brush
+TODO
+
+### Usage
+TODO
+
+### Examples
+TODO
