@@ -28,13 +28,26 @@ TODO example screenshot before brushes
 
 ## Solid Brush
 
-Outputs just one block type
+Outputs a single block pattern
 
 ### Usage
 
 #### `/z`
 
+Uses your currently held block for the single block
+
 #### `/z [block]`
+
+Uses the provided block name or ID for the single block
+
+### Examples
+
+* `/z` 
+
+![image](https://user-images.githubusercontent.com/6509348/190856648-4a28808b-ff00-4d53-bc26-2f7977e9ba90.png)
+* `/z bedrock`
+
+![image](https://user-images.githubusercontent.com/6509348/190856629-bd7861bd-e8fb-4580-8ac6-d3d0fa915955.png)
 
 ## Checkered Brush
 
