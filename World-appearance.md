@@ -14,6 +14,8 @@ scope reset - default notes
 
 zone > level > global > client
 
+Note on env defaulting to level scope
+
 ## Commands
 
 ### Textures
