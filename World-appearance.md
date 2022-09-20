@@ -20,47 +20,59 @@ scope reset - default notes
 
 `/texture [scope] reset`
 
-### Env
-
-TODO how to group?
-either by colors, properties
-or by e.g. Clouds: color,speed,height Lighting:sun,shadow Weather:value,fade,speed Skybox:color, horspeed, vertical speed, Fog:color,max,smooth
+### Environment
 
 `/env [scope] normal`
 
-`/env [scope] Weather [value]`
+Resets all environment colors and properties to default
 
-`/env [scope] Horizon [value]`
-
-`/env [scope] Border [value]`
-
-`/env [scope] CloudsHeight [value]`
-
-`/env [scope] EdgeLevel [value]`
-
-`/env [scope] SidesOffset [value]`
-
-`/env [scope] Sky [value]`
-
-`/env [scope] Clouds [value]`
-
-`/env [scope] Fog [value]`
+#### Lighting
 
 `/env [scope] Sun [value]`
 
 `/env [scope] Shadow [value]`
 
-`/env [scope] Skybox [value]`
+#### Weather
 
-`/env [scope] CloudsSpeed [value]`
+`/env [scope] Weather [value]`
 
 `/env [scope] WeatherSpeed [value]`
 
 `/env [scope] WeatherFade [value]`
 
-`/env [scope] SmoothFog [value]`
+#### Horizon and borders
+
+`/env [scope] Horizon [value]`
+
+`/env [scope] Border [value]`
+
+`/env [scope] EdgeLevel [value]`
+
+`/env [scope] SidesOffset [value]`
+
+#### Clouds
+
+`/env [scope] Clouds [value]`
+
+`/env [scope] CloudsHeight [value]`
+
+`/env [scope] CloudsSpeed [value]`
+
+#### Sky
+
+`/env [scope] Sky [value]`
+
+#### Fog
+
+`/env [scope] Fog [value]`
 
 `/env [scope] MaxFog [value]`
+
+`/env [scope] SmoothFog [value]`
+
+#### Skybox
+
+`/env [scope] Skybox [value]`
 
 `/env [scope] SkyboxHorSpeed [value]`
 
