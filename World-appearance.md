@@ -12,6 +12,8 @@ Level - overrides global
 
 scope reset - default notes
 
+zone > level > global > client
+
 ## Commands
 
 ### Textures
