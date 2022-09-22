@@ -14,7 +14,7 @@ scope reset - default notes
 
 level > global > client
 
-Auto creation notes
+Auto custom block creation from core blocks notes
 
 ## Copying
 
@@ -52,4 +52,8 @@ Auto creation notes
 
 `/[cmd] abort`
 
-`/[cmd] reset`
+Stops/Cancels the block creation process
+
+`/[cmd] revert`
+
+Goes back to the previous step of the block creation process
