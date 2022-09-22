@@ -14,6 +14,8 @@ scope reset - default notes
 
 level > global > client
 
+Auto creation notes
+
 ## Copying
 
 `/[cmd] copy [source ID(s)]`
