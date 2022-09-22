@@ -24,6 +24,8 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 [[Physics|Physics]]
 
+[[World appearance|World-appearance]]
+
 [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
 
 ## Advanced usage
@@ -42,6 +44,12 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 [[BlockDB format|BlockDB-format]]
 
 [[Level format|Level-format]]
+
+### Other
+
+[[Files layout|Data-and-configuration-files-overview]]
+
+[[Standalone build|Standalone-builds-using-mkbundle]]
 
 ---
 
