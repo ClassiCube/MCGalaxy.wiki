@@ -13,6 +13,10 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 [Creating a server (external)](https://www.classicube.net/forum/viewpost/8196-mcgalaxy_server_creation_guide/)
 
+[[Realms (/os)|Realms]]
+
+[[Copy and paste|Copy-and-paste]]
+
 ## Intermediate usage
 [[Discord relay bot|Discord-relay-bot]]
 
@@ -25,6 +29,8 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 [[Physics|Physics]]
 
 [[World appearance|World-appearance]]
+
+[[Custom blocks|Custom-blocks]]
 
 [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
 
