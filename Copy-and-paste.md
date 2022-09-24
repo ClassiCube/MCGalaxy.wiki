@@ -10,6 +10,14 @@ MCGalaxy comes with extensive support for copying and pasting blocks
 
 # Advanced usage
 
+## Multiple copies
+
+Some ranks allow switching between multiple copies
+
+`/copyslot`
+
+`/copyslot [number]`
+
 ## Copying
 
 `/copy`
@@ -27,12 +35,6 @@ MCGalaxy comes with extensive support for copying and pasting blocks
 `/paste [blocks]..`
 
 `/pastenot [blocks]..`
-
-## Multiple copies
-
-`/copyslot`
-
-`/copyslot [number]`
 
 ## Saved copies
 
