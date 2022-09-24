@@ -1,5 +1,15 @@
 MCGalaxy comes with extensive support for copying and pasting blocks
 
+# Basic usage
+
+`/copy` - Copies all of the blocks between two points, excluding air
+
+`/copy air` - Copies all of the blocks between two points, including air
+
+`/paste` - Pastes the most recent `/copy`
+
+# Advanced usage
+
 ## Copying
 
 `/copy`
