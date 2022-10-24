@@ -30,14 +30,6 @@ Generates C# source code for an example command and saves it to `extra/commands/
 
 Compiles the given C# source code file in `extra/commands/source` folder into a .dll
 
-#### `/cmdcreate [name] vb`
-
-Generates Visual Basic source code instead
-
-#### `/compile [name] vb`
-
-Compiles Visual Basic source code instead
-
 #### Loading/Unloading
 
 #### `/cmdload [name]`
@@ -73,14 +65,6 @@ Generates C# source code for an example plugin and saves it to `plugins` folder
 
 Compiles the given C# source code file in `plugins` folder into a .dll
 
-#### `/pcreate [name] vb`
-
-Generates Visual Basic source code instead
-
-#### `/pcompile [name] vb`
-
-Compiles Visual Basic source code instead
-
 #### Loading/Unloading
 
 #### `/pload [name]`
@@ -94,3 +78,15 @@ Unloads the given plugin from the server. See `/plugins` for the list of current
 ### Autoloading on server startup
 
 Plugins are automatically loaded on server startup by default
+
+## Visual Basic support
+
+As both MCGalaxy and the majority of custom commands/plugins are written in C#, it is recommended that you also write commands/plugins in C#
+
+However, creating and compiling custom commands/plugins written in Visual Basic can still be done by using the following commands instead:
+* `/cmdcreate [name] vb`
+* `/compile [name] vb`
+* `/pcreate [name] vb`
+* `/pcompile [name] vb`
+
+
