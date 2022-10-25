@@ -65,6 +65,12 @@ Generates C# source code for an example plugin and saves it to `plugins` folder
 
 Compiles the given C# source code file in `plugins` folder into a .dll
 
+#### `/pcompile [name1,name2..]`
+
+Compiles the given C# source code files in `plugins` folder into a .dll
+
+Example: `/pcompile test,utils` compiles `test.cs` and `utils.cs` into `test.dll`
+
 #### Loading/Unloading
 
 #### `/pload [name]`
