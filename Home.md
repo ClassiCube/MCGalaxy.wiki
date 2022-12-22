@@ -56,7 +56,3 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 [[Files layout|Data-and-configuration-files-overview]]
 
 [[Standalone build|Standalone-builds-using-mkbundle]]
-
----
-
-_Think some useful information is missing from here, or I've made a mistake somewhere? Let me (UnknownShadow200) know on Discord as UnknownShadow200#2728_
