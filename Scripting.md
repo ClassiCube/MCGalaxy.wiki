@@ -1,4 +1,4 @@
-MCGalaxy comes with extensive support for scripting/modding the software using C# and Visual Basic.
+MCGalaxy comes with extensive support for scripting/modding the software using C#.
 
 The two main ways this can be accomplished are through **Custom commands** and **Custom plugins**.
 
@@ -87,7 +87,7 @@ Plugins are automatically loaded on server startup by default
 
 ## Visual Basic support
 
-As both MCGalaxy and the majority of custom commands/plugins are written in C#, it is recommended that you also write commands/plugins in C#
+As both MCGalaxy and the majority of custom commands/plugins are written in C#, it is highly recommended that you also write commands/plugins in C#
 
 However, creating and compiling custom commands/plugins written in Visual Basic can still be done by using the following commands instead:
 * `/cmdcreate [name] vb`
