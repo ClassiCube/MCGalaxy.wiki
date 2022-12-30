@@ -89,7 +89,10 @@ Plugins are automatically loaded on server startup by default
 
 As both MCGalaxy and the majority of custom commands/plugins are written in C#, it is highly recommended that you also write commands/plugins in C#
 
-However, creating and compiling custom commands/plugins written in Visual Basic can still be done by using the following commands instead:
+However, creating and compiling custom commands/plugins written in Visual Basic can still be done by:
+
+1. Compiling and loading the [Visual Basic Compiler plugin](https://github.com/ClassiCube/MCGalaxy-Plugins/blob/master/VisualBasicCompiler.cs)
+2. Using the following commands instead:
 * `/cmdcreate [name] vb`
 * `/compile [name] vb`
 * `/pcreate [name] vb`
