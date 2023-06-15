@@ -11,10 +11,10 @@ Although MCGalaxy is compiled for .NET 4.0 normally, it can also be compiled for
 
     Change `TargetFrameworkVersion` from `4.0` to `2.0`
 
-2) In `MCGalaxy/MCGalaxy_.csproj`
+2) In `MCGalaxy/MCGalaxy_.csproj`:
 
    Underneath `<Reference Include="System.Drawing" />`, add `<Reference Include="System.Core" />`
 
-3) In `MCGalaxy/MCGalaxy_.csproj`
+3) In `MCGalaxy/MCGalaxy_.csproj`:
 
    Change `DefineConstants` from `DEBUG;TRACE` to `DEBUG;TRACE;NET_20`
