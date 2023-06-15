@@ -2,8 +2,13 @@ Although MCGalaxy is compiled for .NET 4.0 normally, it can also be compiled for
 
 (This is usually not useful, except for old operating systems such as Windows 98)
 
+## Visual Studio
+
+TODO
+
 ## SharpDevelop
 
+TODO
 
 ## Mono
 
