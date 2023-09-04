@@ -3,7 +3,7 @@ Using custom textures in MCGalaxy.
 # Prerequisites
 A program capable of editing .png images and saving WITH TRANSPARENCY (So, no default MS Paint allowed!!!)
 Here are two free programs that are recommended:
-- Paint.net ( https://www.getpaint.net/ ) (windows)
+- Paint.net ( https://www.getpaint.net/ ) (Windows)
 - Gimp ( https://www.gimp.org/ ) (Multi-platform)
 
 # Step one: get a texture pack template
@@ -15,8 +15,7 @@ Here are two free programs that are recommended:
 # Step two: editing the texture pack
 Go inside the zip file, locate the file you want to edit (e.g. terrain.png), copy that file, and paste it outside of the .zip file.
 
-In most cases, you want to change or add new block textures. The file for this is named terrain.png
-Now that you have terrain.png outside the zip file, you can edit it. Open it in your program of choice and have at it.
+In most cases, you want to change or add new block textures. The file for this is named terrain.png. Now that you have terrain.png outside the zip file, you can edit it. Open it in your program of choice and have at it.
 
 If you are editing an existing server's texture pack, it may be useful to put new textures at the bottom right to avoid conflicting with possible future textures the server owner decides to add.
 
