@@ -5,10 +5,11 @@
 * [[Drawing|Drawing]]
 * [[Moderation|Moderation]]
 ### Intermediate
-* [[Brushes|Brushes]]
 * [[Bots/NPCs|Bots]]
-* [[Zones|Zones]]
+* [[Brushes|Brushes]]
+* [[Custom textures|Custom textures]]
 * [[Physics|Physics]]
+* [[Zones|Zones]]
 ### Scripting
 * [[Overview|Scripting]]
 * [[API changes|API changes]]
