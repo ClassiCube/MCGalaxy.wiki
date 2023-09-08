@@ -1,16 +1,3 @@
 * [Home](https://github.com/UnknownShadow200/MCGalaxy/wiki)
-### Basic
-* [[Chat|Chat]]
-* [[Commands|Commands]]
-* [[Drawing|Drawing]]
-* [[Moderation|Moderation]]
-### Intermediate
-* [[Bots/NPCs|Bots]]
-* [[Brushes|Brushes]]
-* [[Custom textures|Custom textures]]
-* [[Physics|Physics]]
-* [[Zones|Zones]]
-### Scripting
-* [[Overview|Scripting]]
-* [[API changes|API changes]]
-* [[API breakages|API breakages]]
+
+TODO: Rethink the purpose of this sidebar. Was previously [just a poorly synced copy](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) of the Home page.
