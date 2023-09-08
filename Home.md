@@ -24,6 +24,8 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 
 [[Bots/NPCs|Bots]]
 
+[[Custom textures|Custom textures]]
+
 [[Zones|Zones]]
 
 [[Physics|Physics]]
@@ -35,9 +37,6 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
 
 ## Advanced usage
-
-[[Scripting|Scripting]]
-
 [[Transforms|Transforms]]
 
 [[Block properties|BlockProps]]
@@ -45,6 +44,12 @@ Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
 [Dual heartbeats (external)](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
 
 ## Technical info (for developers):
+
+[[Plugins and custom commands|Scripting]]
+
+[[API changes|API changes]]
+
+[[API breakages|API breakages]]
 
 ### File formats:
 [[BlockDB format|BlockDB-format]]
