@@ -1,4 +1,4 @@
-* [Home](https://github.com/UnknownShadow200/MCGalaxy/wiki)
+* [Home/Introduction](https://github.com/UnknownShadow200/MCGalaxy/wiki)
 ## Basic usage
 * [[Chat|Chat]]
 * [[Creating levels|Creating-levels]]
