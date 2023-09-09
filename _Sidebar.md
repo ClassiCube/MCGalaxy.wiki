@@ -15,7 +15,7 @@
 * [[Ranks|Ranks]]
 ## Server setup and configuration
 * [[Creating a hub level|Ranks]]
-* [[Connecting chat to discord|Discord-relay-bot]]
+* [[Connecting chat to Discord|Discord-relay-bot]]
 * [Allowing Betacraft players to connect](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
 ## Building
 * [[Drawing|Drawing]]
