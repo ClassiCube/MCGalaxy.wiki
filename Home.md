@@ -4,7 +4,9 @@ Welcome to the MCGalaxy! For a general introduction to using MCGalaxy, keep read
 ## Using Commands
 Most everything that can be done in MCGalaxy is done through chat commands. To use a command, open chat and type "/" followed by the command's name and arguments. For instance, `/me is using a command!`
 ### The most important command: /help
-Every command in MCGalaxy comes with an explanation of how it's used. To see the explanation for a command, type `/help [command]`. You will see something like this:
+Every command in MCGalaxy comes with an explanation of how it's used.
+
+To see the explanation for a command, type `/help [command]`. You will see something like this:
 
 ![image](https://github.com/UnknownShadow200/MCGalaxy/assets/7892772/3b278ac1-b10b-4154-9e18-80fb4b772e54)
 
