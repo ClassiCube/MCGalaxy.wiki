@@ -1,63 +1,18 @@
-Welcome! Here you can find all you wanted to know (and more) about MCGalaxy.
+# Introduction to MCGalaxy
+Welcome to the MCGalaxy! For a general introduction to using MCGalaxy, keep reading this page. If you would like to jump to a specific topic, see the sidebar on the right.
 
-[TODO: Link from main readme to here]
+## Using Commands
+Most everything that can be done in MCGalaxy is done through chat commands. To use a command, open chat and type "/" followed by the command's name and arguments. For instance, `/me is using a command!`
+### The most important command: /help
+Every command in MCGalaxy comes with an explanation of how it's used. To see the explanation for a command, type `/help [command]`. You will see something like this:
 
-## Basic usage
-[[Chat|Chat]] [TODO: PM, level chat, @@console, ' /' and ' \', /opchat, /adminchat, rank chat]
+![image](https://github.com/UnknownShadow200/MCGalaxy/assets/7892772/3b278ac1-b10b-4154-9e18-80fb4b772e54)
 
-[[Commands|Commands]] [TODO: Basic commands, /whois, /place, etc]
+* When you see [word] surrounded by square brackets in help, that means it's a required argument for the command.
+* When you see \<word\> surrounded by angled brackets in help, that means it's an optional argument for the command.
 
-[[Drawing|Drawing]]
-
-[[Copy and paste|Copy-and-paste]]
-
-[[Realms (/os)|Realms]]
-
-[[Moderation|Moderation]]
-
-[Creating a server (external)](https://www.classicube.net/forum/viewpost/8196-mcgalaxy_server_creation_guide/)
-
-## Intermediate usage
-[[Discord relay bot|Discord-relay-bot]]
-
-[[Brushes|Brushes]]
-
-[[Bots/NPCs|Bots]]
-
-[[Custom textures|Custom textures]]
-
-[[Zones|Zones]]
-
-[[Physics|Physics]]
-
-[[World appearance|World-appearance]]
-
-[[Custom blocks|Custom-blocks]]
-
-[Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
-
-## Advanced usage
-[[Transforms|Transforms]]
-
-[[Block properties|BlockProps]]
-
-[Dual heartbeats (external)](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
-
-## Technical info (for developers):
-
-[[Plugins and custom commands|Scripting]]
-
-[[API changes|API changes]]
-
-[[API breakages|API breakages]]
-
-### File formats:
-[[BlockDB format|BlockDB-format]]
-
-[[Level format|Level-format]]
-
-### Other
-
-[[Files layout|Data-and-configuration-files-overview]]
-
-[[Standalone build|Standalone-builds-using-mkbundle]]
+You do not have to type the brackets. For instance, `/museum main 4` to visit the 4th backup of main, or `/museum 4` to visit the 4th backup of the level you are currently in.
+## Essential basic commands
+- Go to other players: `/tp` or `/tpa` (tpa requests a teleport)
+- Go to other levels: `/goto`
+- Create other levels: `/newlvl` (see the [[Level creation|Level-creation]] page)
