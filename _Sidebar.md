@@ -16,7 +16,7 @@
 ## Server setup and configuration
 * [[Creating a hub level|Ranks]]
 * [[Connecting chat to discord|Discord-relay-bot]]
-* [Allow Betacraft players to connect](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
+* [Allowing Betacraft players to connect](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
 ## Building
 * [[Drawing|Drawing]]
 * [[Copy and paste|Copy-and-paste]]
