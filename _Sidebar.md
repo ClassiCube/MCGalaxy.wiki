@@ -1,25 +1,37 @@
 * [Home](https://github.com/UnknownShadow200/MCGalaxy/wiki)
 ## Basic usage
 * [[Chat|Chat]]
-* [[Commands|Commands]] (empty page)
+* [[Creating levels|Creating-levels]]
+* [[Portals|Portals]]
+* [[Message/Command blocks|Message-blocks]]
+## Moderation
+* [[Introduction to moderation|Moderation]]
+* [[Bans|Bans]]
+* [[Chat moderation|Chat-moderation]]
+* [[Anti-grief moderation|Ranks]]
+## Permissions and ranks
+* [[Level permissions|Level-permissions]]
+* [[Command permissions|Command-permissions]]
+* [[Ranks|Ranks]]
+## Server setup and configuration
+* [[Creating a hub level|Ranks]]
+* [[Connecting chat to discord|Discord-relay-bot]]
+* [Allow Betacraft players to connect](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
+## Building
 * [[Drawing|Drawing]]
 * [[Copy and paste|Copy-and-paste]]
-* [[Realms (/os)|Realms]]
-* [[Moderation|Moderation]]
-## Intermediate usage
-* [[Discord relay bot|Discord-relay-bot]]
 * [[Brushes|Brushes]]
-* [[Bots/NPCs|Bots]]
+* [[Transforms|Transforms]]
+## Customizing levels
 * [[Custom textures|Custom textures]]
-* [[Zones|Zones]]
-* [[Physics|Physics]]
-* [[World appearance|World-appearance]]
+* [[Environment appearance|World-appearance]]
 * [[Custom blocks|Custom-blocks]]
 * [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
-## Advanced usage
-* [[Transforms|Transforms]]
 * [[Block properties|BlockProps]]
-* [Dual heartbeats (external)](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
+## Miscellaneous
+* [[Bots/NPCs|Bots]]
+* [[Level zones|Zones]]
+* [[Level physics|Physics]]
 ## Technical info (for developers):
 * [[Plugins and custom commands|Scripting]]
 * [[API changes|API changes]]
