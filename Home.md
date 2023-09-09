@@ -15,4 +15,4 @@ You do not have to type the brackets. For instance, `/museum main 4` to visit th
 ## Essential basic commands
 - Go to other players: `/tp` or `/tpa` (tpa requests a teleport)
 - Go to other levels: `/goto`
-- Create other levels: `/newlvl` (see the [[Level creation|Level-creation]] page)
+- Create other levels: `/newlvl` (see the [[Creating levels|Creating-levels]] page)
