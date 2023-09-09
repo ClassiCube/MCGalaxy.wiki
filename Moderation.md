@@ -4,18 +4,6 @@ A variety of commands are included to assist you in dealing with such players. L
 
 Note: The commands listed below are only a summary. Type `/help [command]` to see more details
 
-## Command syntax
-
-`[]` means a required argument<br>
-`<>` means an optional argument
-
-So for instance, with `/Kick [player] <reason>`, you can either do
-
-1) `/kick test`
-2) `/kick test annoying`
-
-*TODO: Move to Commands page instead and link to that*
-
 ## Dealing punishment
 
 #### `/Kick [player] <reason>`
