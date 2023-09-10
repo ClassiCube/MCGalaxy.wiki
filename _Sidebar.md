@@ -11,6 +11,7 @@
 * [[Level permissions|Level-permissions]]
 * [[Portals|Portals]]
 * [[Message/Command blocks|Message-blocks]]
+* [[Bots/NPCs|Bots]]
 
 </details>
 <details>
@@ -88,18 +89,19 @@
 * [[Custom textures|Custom textures]]
 * [[Custom blocks|Custom-blocks]]
 * [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
-* [[Block properties|BlockProps]]
 
 </details>
 <details>
 <summary>
 
-## Miscellaneous
+## Blocks
 
 </summary>
 
-* [[Bots/NPCs|Bots]]
-* [[Level physics|Physics]]
+* [[Block permissions|Block-permissions]]
+* [[Custom blocks|Custom-blocks]]
+* [[Block properties|Blockprops]]
+* [[Block physics|Physics]]
 
 </details>
 <details>
