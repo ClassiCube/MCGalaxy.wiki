@@ -15,3 +15,5 @@ These will be sent to their `/inbox`. See `/help inbox` for more info.
 Using `/map chat` or `/os map chat` toggles local chat for the level you're in.
 
 When a level has local chat on, chat sent in the level will only be seen by other players in that level. Chat from other levels will not be seen either. This is a good option for roleplay or to get some peace and quiet while building in your level.
+
+As a side note, player death messages are always sent as local chat mode even if the level does not have it enabled.
