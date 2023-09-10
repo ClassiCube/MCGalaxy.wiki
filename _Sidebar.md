@@ -47,6 +47,7 @@
 * [[Level permissions|Level-permissions]]
 * [[Level permission zones|Zones]]
 * [[Command permissions|Command-permissions]]
+* [[Block permissions|Block-permissions]]
 * [[Ranks|Ranks]]
 
 </details>
