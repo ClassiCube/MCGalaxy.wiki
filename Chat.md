@@ -1,0 +1,17 @@
+By default, your chat will be sent to all players in the server. There are a few different ways to change who your chat is sent to.
+
+## Direct messages
+#### Sending direct messages (whisper) to online players
+To send a single direct message to an online player, start your message with `@[name]` and then type your message.
+
+For instance, `@goodly how to make a server pls?` well send "how to make a server pls?" to goodly.
+
+If you would like to send many direct messages without having to type @[name] each time, you can toggle direct messages using `/whisper [name]`
+#### Sending direct messages (mail) to offline players
+To send mail to offline players that they can read when they join later, use `/send [name] [message]`
+These will be sent to their `/inbox`. See `/help inbox` for more info.
+
+## Local chat
+Using `/map chat` or `/os map chat` toggles local chat for the level you're in.
+
+When a level has local chat on, chat sent in the level will only be seen by other players in that level. Chat from other levels will not be seen either. This is a good option for roleplay or to get some peace and quiet while building in your level.
