@@ -1,5 +1,7 @@
 By default, your chat will be sent to all players in the server. There are a few different ways to change who your chat is sent to.
 
+For information on moderating chat (muting), see the [[Chat moderation|Chat-moderation]] page.
+
 ## Direct messages
 #### Sending direct messages (whisper) to online players
 To send a single direct message to an online player, start your message with `@[name]` and then type your message.
