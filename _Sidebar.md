@@ -1,100 +1,38 @@
-* [Home/Introduction](https://github.com/UnknownShadow200/MCGalaxy/wiki)
-<details>
-<summary>
-
+* [Home](https://github.com/UnknownShadow200/MCGalaxy/wiki)
 ## Basic usage
-
-</summary>
-
 * [[Chat|Chat]]
 * [[Creating levels|Creating-levels]]
 * [[Portals|Portals]]
 * [[Message/Command blocks|Message-blocks]]
-
-</details>
-<details>
-<summary>
-
 ## Moderation
-
-</summary>
-
 * [[Introduction to moderation|Moderation]]
 * [[Bans|Bans]]
 * [[Chat moderation|Chat-moderation]]
 * [[Anti-grief moderation|Ranks]]
-
-</details>
-<details>
-<summary>
-
 ## Permissions and ranks
-
-</summary>
-
 * [[Level permissions|Level-permissions]]
 * [[Command permissions|Command-permissions]]
 * [[Ranks|Ranks]]
-
-</details>
-<details>
-<summary>
-
 ## Server setup and configuration
-
-</summary>
-
 * [[Creating a hub level|Ranks]]
-* [[Connecting chat to Discord|Discord-relay-bot]]
-* [Allowing Betacraft players to connect](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
-
-</details>
-<details>
-<summary>
-
+* [[Connecting chat to discord|Discord-relay-bot]]
+* [Allow Betacraft players to connect](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
 ## Building
-
-</summary>
-
 * [[Drawing|Drawing]]
 * [[Copy and paste|Copy-and-paste]]
 * [[Brushes|Brushes]]
 * [[Transforms|Transforms]]
-
-</details>
-<details>
-<summary>
-
 ## Customizing levels
-
-</summary>
-
-* [[Environment appearance|World-appearance]]
 * [[Custom textures|Custom textures]]
+* [[Environment appearance|World-appearance]]
 * [[Custom blocks|Custom-blocks]]
 * [Custom blocks (external)](https://www.classicube.net/forum/viewpost/6048-custom_block_creation_a_user39s_field_guide/)
 * [[Block properties|BlockProps]]
-
-</details>
-<details>
-<summary>
-
 ## Miscellaneous
-
-</summary>
-
 * [[Bots/NPCs|Bots]]
 * [[Level zones|Zones]]
 * [[Level physics|Physics]]
-
-</details>
-<details>
-<summary>
-
 ## Technical info (for developers):
-
-</summary>
-
 * [[Plugins and custom commands|Scripting]]
 * [[API changes|API changes]]
 * [[API breakages|API breakages]]
@@ -104,5 +42,3 @@
 ### Other
 * [[Files layout|Data-and-configuration-files-overview]]
 * [[Standalone build|Standalone-builds-using-mkbundle]]
-
-</details>
