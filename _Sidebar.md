@@ -100,8 +100,10 @@
 
 * [[Block permissions|Block-permissions]]
 * [[Custom blocks|Custom-blocks]]
+* [[Message/Command blocks|Message-blocks]]
 * [[Block properties|Blockprops]]
 * [[Block physics|Physics]]
+
 
 </details>
 <details>
