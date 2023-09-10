@@ -22,10 +22,9 @@
 * [[Introduction to moderation|Moderation]]
 * [[Bans|Bans]]
 * [[Chat moderation|Chat-moderation]]
-* [[Undoing grief|Anti-grief-moderation]]
+* [[Undoing grief|Undoing grief]]
 
 </details>
-<details>
 <details>
 <summary>
 
@@ -35,7 +34,7 @@
 
 * [[Building permissions|Level-permissions]]
 * [[Protected zones|Zones]]
-* [[Undoing grief|Anti-grief-moderation]]
+* [[Undoing grief|Undoing grief]]
 
 </details>
 <details>
