@@ -22,7 +22,20 @@
 * [[Introduction to moderation|Moderation]]
 * [[Bans|Bans]]
 * [[Chat moderation|Chat-moderation]]
-* [[Anti-grief moderation|Ranks]]
+* [[Undoing grief|Anti-grief-moderation]]
+
+</details>
+<details>
+<details>
+<summary>
+
+## Grief protection
+
+</summary>
+
+* [[Building permissions|Level-permissions]]
+* [[Protected zones|Zones]]
+* [[Undoing grief|Anti-grief-moderation]]
 
 </details>
 <details>
@@ -33,6 +46,7 @@
 </summary>
 
 * [[Level permissions|Level-permissions]]
+* [[Level permission zones|Zones]]
 * [[Command permissions|Command-permissions]]
 * [[Ranks|Ranks]]
 
@@ -84,7 +98,6 @@
 </summary>
 
 * [[Bots/NPCs|Bots]]
-* [[Level zones|Zones]]
 * [[Level physics|Physics]]
 
 </details>
