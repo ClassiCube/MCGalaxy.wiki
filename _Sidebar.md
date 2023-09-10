@@ -8,6 +8,7 @@
 
 * [[Chat|Chat]]
 * [[Creating levels|Creating-levels]]
+* [[Level permissions|Level-permissions]]
 * [[Portals|Portals]]
 * [[Message/Command blocks|Message-blocks]]
 
@@ -32,7 +33,7 @@
 
 </summary>
 
-* [[Building permissions|Level-permissions]]
+* [[Level permissions|Level-permissions]]
 * [[Protected zones|Zones]]
 * [[Undoing grief|Undoing grief]]
 
