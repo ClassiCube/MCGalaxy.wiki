@@ -19,7 +19,7 @@ The `[width]` `[height]` and `[length]` arguments correspond to the X, Y, and Z 
 If you are planning to make a level that is fully compatible with the old Java 0.30 applet (not ClassiCube), use [power of two](https://en.wikipedia.org/wiki/Power_of_two) level sizes. Failing to do so will make level borders look buggy and not show up correctly. Power of two sizes include 16, 32, 64, 128, 256, 512, 1024, and so on (doubles each time).
 
 ## Level themes
-The default theme is `flat`, and it will be selected if you do not specify a theme when generating a level.
+The default theme is `flat` and it will be used if you don't specify a theme when generating a level.
 
 To see all of the available themes, `/help` will comes in handy again: `/help newlvl themes`
 
