@@ -1,6 +1,8 @@
 By default, your chat will be sent to all players in the server. There are a few different ways to change who your chat is sent to.
 
 For information on moderating chat (muting), see the [[Chat moderation|Chat-moderation]] page.
+
+Click any of the categories below to read more about them.
 <details>
 <summary>
 
