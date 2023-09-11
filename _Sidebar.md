@@ -81,6 +81,17 @@
 <details>
 <summary>
 
+## Managing levels
+
+</summary>
+
+* [[Creating levels|Creating-levels]]
+* [[Copying, renaming, and deleting levels|Copying-renaming-deleting-levels]]
+
+</details>
+<details>
+<summary>
+
 ## Customizing levels
 
 </summary>
@@ -109,7 +120,7 @@
 <details>
 <summary>
 
-## Technical info (for developers):
+## Technical info (for developers)
 
 </summary>
 
