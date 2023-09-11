@@ -14,6 +14,8 @@ To see the explanation for a command, type `/help [command]`. You will see somet
 * When you see \<word\> surrounded by angled brackets in help, that means it's an optional argument for the command.
 
 You do not have to type the brackets. For instance, `/museum main 4` to visit the 4th backup of main, or `/museum 4` to visit the 4th backup of the level you are currently in.
+
+**It cannot be stressed enough how important /help is.** Even if you think you already know how a command works, there may be very useful features you are missing if you skip reading the help.
 ## Essential basic commands
 - Go to other players: `/tp` or `/tpa` (tpa requests a teleport)
 - Go to other levels: `/goto`
