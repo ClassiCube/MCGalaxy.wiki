@@ -60,7 +60,7 @@
 
 </summary>
 
-* [[Creating a hub level|Ranks]]
+* [[Creating a hub level|Creating-a-hub-level]]
 * [[Connecting chat to Discord|Discord-relay-bot]]
 * [Allowing Betacraft players to connect](https://f.classicube.net/topic/1590-how-to-set-up-authentication-for-players-on-betacraft/)
 
