@@ -2,7 +2,7 @@ Levels are created using the `/newlvl` command. They can also be created using `
 
 As usual, we should use `/help newlvl` to see how the command is used.
 
-![image](https://github.com/UnknownShadow200/MCGalaxy/assets/7892772/944cad91-e5a5-4bfd-b6a3-84131290d754)
+![image](https://github.com/UnknownShadow200/MCGalaxy/assets/7892772/e450feff-50fe-4a57-aa0f-c74db231a321)
 
 
 ## Level size
@@ -10,7 +10,8 @@ The `[width]` `[height]` and `[length]` arguments correspond to the X, Y, and Z 
 <details> 
 <summary> Visualization </summary>
 
-![image](https://github.com/UnknownShadow200/MCGalaxy/assets/7892772/a8b2662c-3c47-4502-8c52-05f189c0c9fc)
+![image](https://github.com/UnknownShadow200/MCGalaxy/assets/7892772/1b6f6401-9f2a-499b-ba11-7d7e3273bd75)
+
 
 </details>
 
