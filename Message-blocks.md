@@ -27,7 +27,7 @@ There are a few ways to delete MBs.
 #### If the MB is air or liquid:
 - Place a regular block inside of it, then remove that block.
 #### If the MB is solid
-- Activate delete mode by using `/delete`. This will allow you to delete blocks such as [[portals|Portals]], MBs, and doors instead of triggering them.
+- Activate delete mode by using `/delete`. This will allow you to delete blocks such as [[portals|Portals]], MBs, and [[doors|Physics]] instead of triggering them.
 
 Any building command such as `/z air` can also be used to erase MBs, assuming the block you are using to erase them is not also a MB-capable block.
 
