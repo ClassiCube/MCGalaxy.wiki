@@ -111,6 +111,7 @@
 
 * [[Block permissions|Block-permissions]]
 * [[Custom blocks|Custom-blocks]]
+* [[Portals|Portals]]
 * [[Message/Command blocks|Message-blocks]]
 * [[Block properties|Blockprops]]
 * [[Block physics|Physics]]
