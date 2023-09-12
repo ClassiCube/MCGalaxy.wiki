@@ -36,7 +36,9 @@ To hide the portals, use `/portal show` again.
 Although removing a portal block will make it lose its ability to be triggered, the portal's data is not actually erased right away. This is useful because if you accidentally erase a portal, you can use /undo or place another portal-capable block where it was to restore its functionality. The portal data will only be truly erased if the level unloads and there is no longer a portal-capable block at its position.
 
 ## Changing what blocks can be used as portals
-As mentioned previously, not all blocks can be used as portals. To change this, we will need to use `/blockprops` (or `/os blockprops`).
+As mentioned previously, not all blocks can be used as portals.
+
+To change this, we will need to use `/blockprops` (or `/os blockprops`).
 
 #### Making a block portal-capable in the level you're in
 - `/blockprops level [block] portal`
