@@ -47,7 +47,7 @@ To change this, we will need to use `/blockprops` (or `/os blockprops`).
 
 For `/os blockprops`, only the level you're in can be changed and the level/global argument is not included.
 
-For example, `/os blockprops myportal`
+For example, `/os blockprops myportal portal`
 
 These commands act as toggles. You can make the block stop working as a portal if you use the command again.
 
