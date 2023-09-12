@@ -22,7 +22,7 @@ There are a few ways to delete portals.
 #### If the portal is air or liquid:
 - Place a regular block inside of it, then remove that block.
 #### If the portal is solid
-- Activate delete mode by using `/delete`. This will allow you to delete blocks such as portals, [[message blocks|Message-blocks]], and doors instead of triggering them.
+- Activate delete mode by using `/delete`. This will allow you to delete blocks such as portals, [[message blocks|Message-blocks]], and [[doors|Physics]] instead of triggering them.
 
 Any building command such as `/z air` can also be used to erase portals, assuming the block you are using to erase them is not also a portal-capable block.
 
