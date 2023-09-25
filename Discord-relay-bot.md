@@ -24,9 +24,9 @@ See [here](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot
 
 #### Read permissions
 
-As of August 31st 2022, Discord prevents bots from reading the contents of messages sent from Discord unless Message Content Intent permission has been enabled in their bot account settings
+Discord prevents bots from reading the contents of messages sent from Discord unless the `Message Content Intent` permission has been enabled in their bot account settings
 
-To enable Message Content Intent in bot account settings:
+To enable the `Message Content Intent` permission in bot account settings:
 1. Go to the [Developer Portal](https://discord.com/developers/applications)
 2. Click on the bot in the My Applications list
 3. Click `SETTINGS -> Bot` in left pane
