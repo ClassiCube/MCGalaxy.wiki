@@ -1,10 +1,6 @@
 * [Home/Introduction](https://github.com/UnknownShadow200/MCGalaxy/wiki)
 <details>
-<summary>
-
-## Basic usage
-
-</summary>
+<summary><b>Basic usage</b></summary>
 
 * [[Chat|Chat]]
 * [[Creating levels|Creating-levels]]
@@ -15,11 +11,7 @@
 
 </details>
 <details>
-<summary>
-
-## Moderation
-
-</summary>
+<summary><b>Moderation</b></summary>
 
 * [[Introduction to moderation|Moderation]]
 * [[Bans|Bans]]
@@ -28,11 +20,7 @@
 
 </details>
 <details>
-<summary>
-
-## Grief protection
-
-</summary>
+<summary><b>Grief protection</b></summary>
 
 * [[Level permissions|Level-permissions]]
 * [[Protected zones|Zones]]
@@ -40,11 +28,7 @@
 
 </details>
 <details>
-<summary>
-
-## Permissions and ranks
-
-</summary>
+<summary><b>Permissions and ranks</b></summary>
 
 * [[Level permissions|Level-permissions]]
 * [[Level permission zones|Zones]]
@@ -54,11 +38,7 @@
 
 </details>
 <details>
-<summary>
-
-## Server setup and configuration
-
-</summary>
+<summary><b>Server setup and configuration</b></summary>
 
 * [[Creating a hub level|Creating-a-hub-level]]
 * [[Connecting chat to Discord|Discord-relay-bot]]
@@ -66,11 +46,7 @@
 
 </details>
 <details>
-<summary>
-
-## Building
-
-</summary>
+<summary><b>Building</b></summary>
 
 * [[Drawing|Drawing]]
 * [[Copy and paste|Copy-and-paste]]
@@ -79,22 +55,14 @@
 
 </details>
 <details>
-<summary>
-
-## Managing levels
-
-</summary>
+<summary><b>Managing levels</b></summary>
 
 * [[Creating levels|Creating-levels]]
 * [[Copying, renaming, and deleting levels|Copying-renaming-deleting-levels]]
 
 </details>
 <details>
-<summary>
-
-## Customizing levels
-
-</summary>
+<summary><b>Customizing levels</b></summary>
 
 * [[Environment appearance|World-appearance]]
 * [[Custom textures|Custom textures]]
@@ -103,11 +71,7 @@
 
 </details>
 <details>
-<summary>
-
-## Blocks
-
-</summary>
+<summary><b>Blocks</b></summary>
 
 * [[Block permissions|Block-permissions]]
 * [[Custom blocks|Custom-blocks]]
@@ -119,11 +83,7 @@
 
 </details>
 <details>
-<summary>
-
-## Technical info (for developers)
-
-</summary>
+<summary><b>Technical info (for developers)</b></summary>
 
 * [[Plugins and custom commands|Scripting]]
 * [[API changes|API changes]]
