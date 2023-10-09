@@ -4,11 +4,7 @@ For information on moderating chat (muting), see the [[Chat moderation|Chat-mode
 
 Click any of the categories below to read more about them.
 <details>
-<summary>
-
-### Direct messages
-
-</summary>
+<summary><b>Direct messages</b></summary>
 
 #### Sending direct messages (whisper) to online players
 To send a single direct message to an online player, start your message with `@[name]` and then type your message.
@@ -22,11 +18,7 @@ To send mail to offline players that they can read when they join later, use `/s
 These will be sent to their `/inbox`. See `/help inbox` for more info.
 </details>
 <details>
-<summary>
-
-### Local chat
-
-</summary>
+<summary><b>Local chat</b></summary>
 
 Using `/map chat` or `/os map chat` toggles local chat for the level you're in.
 
@@ -41,11 +33,7 @@ If you are the server owner, you can make force every level to have local chat m
 If you are not running the server GUI, this option can be found in `properties/server.properties` as `world-chat`
 </details>
 <details>
-<summary>
-
-### Opchat and Adminchat
-
-</summary>
+<summary><b>Opchat and Adminchat</b></summary>
 
 Opchat and Adminchat allow sending chat that only online staff can see.
 
