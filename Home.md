@@ -1,5 +1,7 @@
 # Introduction to MCGalaxy
-Welcome to the MCGalaxy. For a general introduction to using MCGalaxy, keep reading this page. If you would like to jump to a specific topic, see the sidebar on the right.
+Welcome to the MCGalaxy. If you are trying to setup a server, see the [README](https://github.com/UnknownShadow200/MCGalaxy#setup) first.
+
+For a general introduction to using MCGalaxy after setup, keep reading this page. If you would like to jump to a specific topic, see the sidebar on the right.
 
 ## Using Commands
 Most everything that can be done in MCGalaxy is done through chat commands. To use a command, open chat and type "/" followed by the command's name and arguments. For instance, `/me is using a command!`
