@@ -9,7 +9,7 @@ Click any of the categories below to read more about them.
 #### Sending direct messages (whisper) to online players
 To send a single direct message to an online player, start your message with `@[name]` and then type your message.
 
-For instance, `@goodly how to make a server pls?` well send "how to make a server pls?" to goodly.
+For instance, `@goodly how to make a server pls?` will send "how to make a server pls?" to goodly.
 
 If you would like to send many direct messages without having to type @[name] each time, you can toggle direct messages using `/whisper [name]`
 #### Sending direct messages (mail) to offline players
