@@ -1,6 +1,6 @@
 MCGalaxy comes with extensive support for scripting/modding the software using C#.
 
-The two main ways this can be accomplished are through **Custom commands** and **Custom plugins**.
+The two main ways this can be accomplished are through **[Custom commands](https://github.com/ClassiCube/MCGalaxy/wiki/Public-Custom-Commands)** and **[Custom plugins](https://github.com/ClassiCube/MCGalaxy/wiki/Public-Custom-Plugins)**.
 
 ### A word of caution
 
