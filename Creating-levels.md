@@ -1,4 +1,4 @@
-Levels are created using the `/newlvl` command. They can also be created using `/os map add`, which has the same arguments as `/newlvl` except you do not specify a level name.
+Levels are created using the `/newlvl` command. They can also be created using `/os add`, which has the same arguments as `/newlvl` except you do not specify a level name.
 
 As usual, we should use `/help newlvl` to see how the command is used.
 
