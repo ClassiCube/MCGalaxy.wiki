@@ -31,7 +31,7 @@ The heightmap theme is unique because it uses the level seed as the url of an im
 Example usage: `/newlvl imagetest [image width] 256 [image height] heightmap [url]`
 
 ## Who can build in newly created levels?
-If the level was created using `/os map add`, it is automatically protected and only the creator can build in it by default.
+If the level was created using `/os add`, it is automatically protected and only the creator can build in it by default.
 
 If the level was created using `/newlvl`, anyone can build in it by default. If you would like to change who is allowed to build in the level, use `/help perbuild`.
 
