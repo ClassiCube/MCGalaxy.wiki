@@ -29,7 +29,7 @@ Dropbox is also an option, provided your server and players are up-to-date.
 To use https://garbage.loan/, just log in with ClassiCube, upload your file, then click the `Copy link` button!
 # Step four: apply the textures
 ### If you are applying it to your /os realm
-Use `/os map texture [url of .zip file]`
+Use `/os texture [url of .zip file]`
 
 You can use ctrl + v to paste the url into your chat bar if you still have it copied from step three.
 ### If you are the server owner
