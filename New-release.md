@@ -10,5 +10,5 @@ To accomplish this:
 3) Update `changelog.txt` with changes of new version
 4) Push a commit titled "Release [version number]"
 5) Wait a few minutes (for latest builds to compile)
-6) Manually run the Release github action
+6) Manually run the Release github action (this will update downloadable release files)
 7) Create a new release on github
