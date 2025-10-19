@@ -36,9 +36,16 @@ Bit 7  | Block was restored
 Bit 8  | Block was undo of other
 Bit 9  | Block was undo of self
 Bit 10 | Block was redo of self
-Bit 11 | Unused (physics change?)
-Bit 12 | Unused
-Bit 13 | Unused
-Bit 14 | Old block is a custom block id
+Bit 11 | Block was affected by FixGrass
+Bit 12 | Old block is an extended block (see below)
+Bit 13 | New block is an extended block (see below)
+Bit 14 | Old block is a custom block id 
 Bit 15 | New block is a custom block id 
 ```
+The actual block ID can be obtained as such:
+```
+Old block: | Flags bit 12 + Flags bit 14 + Old raw block ID
+New block: | Flags bit 13 + Flags bit 15 + New raw block ID
+```
+This is **NOT** the same ID as is received by the client, to ensure custom blocks do not conflict with existing physics block IDs, the server offsets them internally by 256.<br/>
+This means custom blocks begin at server ID 256+66=332 (client ID 66), server ID 512 is client ID 256, and server ID 1023 becomes client ID 767.
