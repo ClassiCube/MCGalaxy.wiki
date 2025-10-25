@@ -87,9 +87,9 @@ Plugins are automatically loaded on server startup by default
 
 ## Compiling in .NET 5 and later
 
-When running MCGalaxy via .NET framework (or mono), it uses the `CodeDomProvider` class to automatically locate and run the C# compiler - unfortunately, this class does **not** work in .NET 5 and later
+When running MCGalaxy via .NET framework (or mono), it is able to automatically locate and run the C# compiler - unfortunately, this class does **not** work in .NET 5 and later
 
-Therefore when running MCGalaxy via .NET 5 or later (or .NET core), you must manually instruct MCGalaxy how to locate and run the C# compiler via the following two environment variables:
+Therefore when running MCGalaxy via .NET 5 or later (or .NET core), MCGalaxy must be manually instructed how to locate and run the C# compiler via the following two environment variables:
 * `MCG_DOTNET_PATH` - path to `dotnet` executable (e.g. `/home/test/.dotnet/dotnet`)
 * `MCG_COMPILER_PATH` - path to `csc.dll` file  (e.g. `/home/test/.dotnet/sdk/6.0.300/Roslyn/bincore/csc.dll`)
 
@@ -97,7 +97,7 @@ The easiest way to set these environment variables is to provide them when runni
 
 ## Visual Basic support
 
-As both MCGalaxy and the majority of custom commands/plugins are written in C#, it is highly recommended that you also write commands/plugins in C#
+As both MCGalaxy and the majority of custom commands/plugins are written in C#, it is highly recommended to also write commands/plugins in C#
 
 However, creating and compiling custom commands/plugins written in Visual Basic can still be done by:
 
