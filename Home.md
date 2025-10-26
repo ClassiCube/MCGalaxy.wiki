@@ -1,5 +1,5 @@
 # Introduction to MCGalaxy
-Welcome to the MCGalaxy wiki. If you are trying to setup a server, see the [README](https://github.com/UnknownShadow200/MCGalaxy#setup) first.
+Welcome to the MCGalaxy. If you are trying to setup a server, see the [README](https://github.com/UnknownShadow200/MCGalaxy#setup) first.
 
 For a general introduction to using MCGalaxy after setup, keep reading this page. If you would like to jump to a specific topic, see the sidebar on the right.
 
